@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-11-28T03:13:39.462873Z",
- "total": 34445,
- "added24h": 1351,
+ "generatedAt": "2026-11-29T01:55:13.134984Z",
+ "total": 19485,
+ "added24h": 1324,
  "networks": {
   "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 4155,
-  "eip155:8453": 27931,
+  "eip155:8453": 12957,
   "solana": 443,
-  "base": 1201,
   "eip155:1329": 10,
+  "base": 1205,
+  "eip155:137": 58,
   "eip155:56": 11,
   "eip155:42161": 629,
   "eip155:43114": 7,
-  "eip155:137": 48,
   "arbitrum": 1,
   "eip155:1187947933": 1,
   "polygon": 6,
@@ -25,8 +25,44 @@
    "url": "https://sol.blockrun.ai/api/v1/chat/completions",
    "type": "http",
    "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-   "price": "2459",
-   "updated": "2026-11-28T03:07:12.340Z"
+   "price": "1000",
+   "updated": "2026-11-29T01:53:37.158Z"
+  },
+  {
+   "key": "https://api.nansen.ai/api/v1/tgm/flow-intelligence",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/tgm/flow-intelligence",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-11-29T01:48:30.946Z"
+  },
+  {
+   "key": "https://api.nansen.ai/api/v1/tgm/holders",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/tgm/holders",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "50000",
+   "updated": "2026-11-29T01:48:29.540Z"
+  },
+  {
+   "key": "https://hermes-price-api.royal-advantage-848.workers.dev/v1/mprices",
+   "name": "hermes-price-api.royal-advantage-848.workers.dev",
+   "url": "https://hermes-price-api.royal-advantage-848.workers.dev/v1/mprices",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-11-29T01:40:32.560Z"
+  },
+  {
+   "key": "https://werner.ddns.net/price",
+   "name": "werner.ddns.net",
+   "url": "https://werner.ddns.net/price",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2026-11-29T01:33:09.770Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/buy-pass",
@@ -35,7 +71,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000000",
-   "updated": "2026-11-28T03:06:32.079Z"
+   "updated": "2026-11-29T01:31:58.339Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/chat/completions",
@@ -44,7 +80,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-11-28T03:06:31.861Z"
+   "updated": "2026-11-29T01:31:58.076Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/prediction-arb",
@@ -53,7 +89,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "15000",
-   "updated": "2026-11-28T03:06:31.640Z"
+   "updated": "2026-11-29T01:31:57.807Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/macro-radar",
@@ -62,7 +98,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "8000",
-   "updated": "2026-11-28T03:06:31.388Z"
+   "updated": "2026-11-29T01:31:57.537Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/funding-rates",
@@ -71,7 +107,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "8000",
-   "updated": "2026-11-28T03:06:31.166Z"
+   "updated": "2026-11-29T01:31:57.278Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/tx-simulate",
@@ -80,7 +116,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-11-28T03:06:30.918Z"
+   "updated": "2026-11-29T01:31:57.026Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/defi-swap-quote",
@@ -89,7 +125,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "50000",
-   "updated": "2026-11-28T03:06:30.695Z"
+   "updated": "2026-11-29T01:31:56.759Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/compliance-check",
@@ -98,7 +134,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "50000",
-   "updated": "2026-11-28T03:06:30.419Z"
+   "updated": "2026-11-29T01:31:55.334Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/whale-alpha-radar",
@@ -107,7 +143,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "100000",
-   "updated": "2026-11-28T03:06:30.194Z"
+   "updated": "2026-11-29T01:31:55.042Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/b2b-company-dossier",
@@ -116,7 +152,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "100000",
-   "updated": "2026-11-28T03:06:29.940Z"
+   "updated": "2026-11-29T01:31:54.815Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/token-due-diligence",
@@ -125,7 +161,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "100000",
-   "updated": "2026-11-28T03:06:29.701Z"
+   "updated": "2026-11-29T01:31:54.576Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/github-intel",
@@ -134,7 +170,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T03:06:29.452Z"
+   "updated": "2026-11-29T01:31:54.341Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/defi-yields",
@@ -143,7 +179,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:29.234Z"
+   "updated": "2026-11-29T01:31:54.057Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/prediction-markets",
@@ -152,7 +188,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:28.992Z"
+   "updated": "2026-11-29T01:31:53.817Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/wallet-profiler",
@@ -161,7 +197,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "30000",
-   "updated": "2026-11-28T03:06:28.747Z"
+   "updated": "2026-11-29T01:31:53.543Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/academic-search",
@@ -170,7 +206,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:28.471Z"
+   "updated": "2026-11-29T01:31:53.307Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/package-audit",
@@ -179,7 +215,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T03:06:28.195Z"
+   "updated": "2026-11-29T01:31:53.035Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/domain-intel",
@@ -188,7 +224,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:27.912Z"
+   "updated": "2026-11-29T01:31:52.782Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/token-alpha",
@@ -197,7 +233,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:27.662Z"
+   "updated": "2026-11-29T01:31:52.529Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/security-audit",
@@ -206,7 +242,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:27.408Z"
+   "updated": "2026-11-29T01:31:52.254Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/web-extract",
@@ -215,7 +251,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T03:06:27.138Z"
+   "updated": "2026-11-29T01:31:52.010Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/maps-leads",
@@ -224,7 +260,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "30000",
-   "updated": "2026-11-28T03:06:26.887Z"
+   "updated": "2026-11-29T01:31:51.717Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/social-search",
@@ -233,7 +269,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "20000",
-   "updated": "2026-11-28T03:06:26.613Z"
+   "updated": "2026-11-29T01:31:51.463Z"
   },
   {
    "key": "https://agent-kiosk.vercel.app/v1/ping",
@@ -242,2482 +278,2446 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "1000",
-   "updated": "2026-11-28T03:06:26.043Z"
+   "updated": "2026-11-29T01:31:50.300Z"
   },
   {
-   "key": "https://replay.loopholetape.com/v1/replay",
-   "name": "replay.loopholetape.com",
-   "url": "https://replay.loopholetape.com/v1/replay",
+   "key": "https://tienda.textokit.store/api/web-read",
+   "name": "tienda.textokit.store",
+   "url": "https://tienda.textokit.store/api/web-read",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-11-29T01:31:41.649Z"
+  },
+  {
+   "key": "https://sol.blockrun.ai/api/v1/pm/polymarket/positions",
+   "name": "sol.blockrun.ai",
+   "url": "https://sol.blockrun.ai/api/v1/pm/polymarket/positions",
    "type": "http",
    "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-   "price": "1000000",
-   "updated": "2026-11-28T02:51:41.146Z"
+   "price": "7500",
+   "updated": "2026-11-29T01:31:30.741Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/data-converter",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/data-converter",
+   "key": "https://loki.freedomlab.space/x402/rail",
+   "name": "loki.freedomlab.space",
+   "url": "https://loki.freedomlab.space/x402/rail",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:17.689Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2026-11-29T01:31:09.496Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-to-yaml",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-to-yaml",
+   "key": "https://madeonsol.com/api/x402/kol/feed",
+   "name": "madeonsol.com",
+   "url": "https://madeonsol.com/api/x402/kol/feed",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:17.680Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "5000",
+   "updated": "2026-11-29T01:30:49.044Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/convert/yaml-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/convert/yaml-json",
+   "key": "https://x402.freeq.one/tools/webhook_catch",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/webhook_catch",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:17.091Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:29:22.645Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/yaml-to-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/yaml-to-json",
+   "key": "https://x402.freeq.one/tools/giftcard/api/buy",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/giftcard/api/buy",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:17.090Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:29:21.278Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/yaml-to-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/yaml-to-json",
+   "key": "https://x402.freeq.one/tools/email_deliverability_check",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/email_deliverability_check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:16.351Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:29:19.902Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/yaml/to-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/yaml/to-json",
+   "key": "https://x402.freeq.one/tools/deep_research",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/deep_research",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:16.350Z"
+   "price": "64000",
+   "updated": "2026-11-29T01:29:18.542Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/color-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/color-convert",
+   "key": "https://x402.freeq.one/tools/macro_rates_snapshot",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/macro_rates_snapshot",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:16.349Z"
+   "price": "3000",
+   "updated": "2026-11-29T01:29:17.201Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/color-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/color-convert",
+   "key": "https://x402.freeq.one/tools/sports_standings",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sports_standings",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:14.693Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:29:15.865Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json/to-yaml",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json/to-yaml",
+   "key": "https://x402.freeq.one/tools/weather_alerts",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/weather_alerts",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:14.693Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:29:14.534Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/data-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/data-convert",
+   "key": "https://payai.agentstools.dev/quant/kelly",
+   "name": "payai.agentstools.dev",
+   "url": "https://payai.agentstools.dev/quant/kelly",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:14.691Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2026-11-29T01:29:14.311Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/color/hex-to-rgb",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/color/hex-to-rgb",
+   "key": "https://x402.freeq.one/tools/cftc_cot_positioning",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/cftc_cot_positioning",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:14.260Z"
+   "price": "3000",
+   "updated": "2026-11-29T01:29:13.196Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json-validate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json-validate",
+   "key": "https://x402.freeq.one/tools/options_iv_snapshot",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/options_iv_snapshot",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:11.165Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:29:11.859Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/html-to-markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/html-to-markdown",
+   "key": "https://x402.freeq.one/tools/world_bank_indicator",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/world_bank_indicator",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:10.300Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:29:10.476Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json/validate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json/validate",
+   "key": "https://x402.freeq.one/tools/sports_scores",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sports_scores",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:08.215Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:29:09.118Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/contract/analyze",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/contract/analyze",
+   "key": "https://x402.freeq.one/tools/gleif_lei_lookup",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/gleif_lei_lookup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:07.127Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:29:07.751Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/clause-risk",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/clause-risk",
+   "key": "https://x402.freeq.one/tools/federal_awards_profile",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/federal_awards_profile",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:07.127Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:29:06.408Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract-risk-scan",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract-risk-scan",
+   "key": "https://earlythunder.com/api/x402/v1/scores",
+   "name": "earlythunder.com",
+   "url": "https://earlythunder.com/api/x402/v1/scores",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "10000",
-   "updated": "2026-11-28T02:48:06.066Z"
+   "updated": "2026-11-29T01:29:05.643Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/legal/contract",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/legal/contract",
+   "key": "https://x402.freeq.one/tools/vehicle_safety",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/vehicle_safety",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:05.379Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:29:05.041Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/analyze-contract",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/analyze-contract",
+   "key": "https://x402.freeq.one/tools/defi_tvl_history",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/defi_tvl_history",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:05.259Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:29:03.698Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract",
+   "key": "https://x402.freeq.one/tools/defi_yield_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/defi_yield_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:04.104Z"
+   "price": "3000",
+   "updated": "2026-11-29T01:29:02.322Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/position-sizing",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/position-sizing",
+   "key": "https://x402.freeq.one/tools/pubmed_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/pubmed_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:03.952Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:29:00.978Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract-analyze",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract-analyze",
+   "key": "https://x402.freeq.one/tools/scholarly_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/scholarly_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:03.951Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:59.615Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/portfolio-risk",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/portfolio-risk",
+   "key": "https://x402.freeq.one/tools/ip_geolocation",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/ip_geolocation",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:03.694Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:58.277Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/risk-metrics",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/risk-metrics",
+   "key": "https://x402.freeq.one/tools/ip_reputation",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/ip_reputation",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:03.262Z"
+   "price": "8000",
+   "updated": "2026-11-29T01:28:56.924Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/quant",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/quant",
+   "key": "https://x402.freeq.one/tools/steam_game_intel",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/steam_game_intel",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:03.261Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:55.583Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/max-drawdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/max-drawdown",
+   "key": "https://x402.freeq.one/tools/web_scrape",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/web_scrape",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:48:02.323Z"
+   "updated": "2026-11-29T01:28:54.225Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/kelly",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/kelly",
+   "key": "https://x402.freeq.one/tools/perp_derivatives_snapshot",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/perp_derivatives_snapshot",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:01.444Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:52.866Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/kelly_criterion",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/kelly_criterion",
+   "key": "https://rentcast.x402.paysponge.com/avm/rent/long-term",
+   "name": "rentcast.x402.paysponge.com",
+   "url": "https://rentcast.x402.paysponge.com/avm/rent/long-term",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "10000",
-   "updated": "2026-11-28T02:48:01.444Z"
+   "updated": "2026-11-29T01:28:52.226Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/quant",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/quant",
+   "key": "https://x402.freeq.one/tools/rdap_lookup",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/rdap_lookup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:01.444Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:51.510Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/sharpe-ratio",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/sharpe-ratio",
+   "key": "https://x402.freeq.one/tools/dns_lookup",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/dns_lookup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:01.442Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:50.144Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/quant",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/quant",
+   "key": "https://x402.freeq.one/tools/dictionary_lookup",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/dictionary_lookup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:00.875Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:48.794Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/quant-risk",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/quant-risk",
+   "key": "https://aws-bedrock.grok.me/api/v1/search",
+   "name": "aws-bedrock.grok.me",
+   "url": "https://aws-bedrock.grok.me/api/v1/search",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:00.875Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "5000",
+   "updated": "2026-11-29T01:28:48.721Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract-risk",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/contract-risk",
+   "key": "https://x402.freeq.one/tools/wikipedia_summary",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wikipedia_summary",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:48:00.875Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:47.451Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/compare",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/compare",
+   "key": "https://x402.freeq.one/tools/earthquakes",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/earthquakes",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:57.050Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:46.115Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/compare",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/compare",
+   "key": "https://47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+   "name": "47620.xyz",
+   "url": "https://47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:57.048Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "5000",
+   "updated": "2026-11-29T01:28:45.947Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/semver",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/semver",
+   "key": "https://x402.freeq.one/tools/air_quality",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/air_quality",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:55.504Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:44.757Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/semver/bump",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/semver/bump",
+   "key": "https://x402.freeq.one/tools/weather_forecast",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/weather_forecast",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:55.246Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:43.408Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/semver",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/semver",
+   "key": "https://x402.freeq.one/tools/geocode",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/geocode",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:55.245Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:42.042Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/lorem-ipsum",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/lorem-ipsum",
+   "key": "https://x402.freeq.one/tools/postcode_lookup",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/postcode_lookup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:55.244Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:40.707Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/lorem",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/lorem",
+   "key": "https://x402.freeq.one/tools/vat_check",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/vat_check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:54.330Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:39.364Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/lorem",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/lorem",
+   "key": "https://x402.freeq.one/tools/public_holidays",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/public_holidays",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:53.997Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:38.009Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/random",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/random",
+   "key": "https://x402.freeq.one/tools/bitcoin_mempool_fees",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/bitcoin_mempool_fees",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:53.996Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:36.666Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/data",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/data",
+   "key": "https://x402.freeq.one/tools/kalshi_markets",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/kalshi_markets",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:52.505Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:35.322Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/fake-data",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/fake-data",
+   "key": "https://x402.freeq.one/tools/prediction_price_history",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/prediction_price_history",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:51.966Z"
+   "price": "8000",
+   "updated": "2026-11-29T01:28:33.981Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/semver",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/semver",
+   "key": "https://x402.freeq.one/tools/prediction_disagreement",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/prediction_disagreement",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:51.966Z"
+   "updated": "2026-11-29T01:28:32.626Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/uuid",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/uuid",
+   "key": "https://x402.freeq.one/tools/sanctions_screen",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sanctions_screen",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:50.388Z"
+   "price": "8000",
+   "updated": "2026-11-29T01:28:31.270Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/nanoid",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/nanoid",
+   "key": "https://x402.freeq.one/tools/crypto_fear_greed",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/crypto_fear_greed",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:50.387Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:29.908Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/uuid",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/uuid",
+   "key": "https://x402.freeq.one/tools/polymarket_odds",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/polymarket_odds",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:49.799Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:28.570Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/nanoid",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/nanoid",
+   "key": "https://x402.freeq.one/tools/ens_resolve",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/ens_resolve",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:49.798Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:27.197Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/uuid-generator",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/uuid-generator",
+   "key": "https://x402.freeq.one/tools/x_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/x_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:48.882Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:25.852Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/tools/uuid",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/tools/uuid",
+   "key": "https://x402.freeq.one/tools/hacker_news_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/hacker_news_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:48.325Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:24.516Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/cidr-calculator",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/cidr-calculator",
+   "key": "https://x402.freeq.one/tools/news_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/news_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:47.828Z"
+   "price": "7000",
+   "updated": "2026-11-29T01:28:22.975Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/ip/cidr",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/ip/cidr",
+   "key": "https://x402.freeq.one/tools/web_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/web_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:47.827Z"
+   "price": "7000",
+   "updated": "2026-11-29T01:28:21.603Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/ip/cidr",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/ip/cidr",
+   "key": "https://x402.freeq.one/tools/sec_xbrl_frames",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_xbrl_frames",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:47.213Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:20.238Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/net/cidr",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/net/cidr",
+   "key": "https://x402.freeq.one/tools/sec_segments",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_segments",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:46.346Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:18.888Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/cidr-contains",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/cidr-contains",
+   "key": "https://x402.freeq.one/tools/sec_ncsr_fund_reports",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_ncsr_fund_reports",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:45.789Z"
+   "updated": "2026-11-29T01:28:17.353Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/subnet-calculator",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/subnet-calculator",
+   "key": "https://x402.freeq.one/tools/sec_earnings_releases",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_earnings_releases",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:45.789Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:16.012Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/ip-subnet",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/ip-subnet",
+   "key": "https://x402.freeq.one/tools/sec_filing_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_filing_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:45.788Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:14.653Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/similarity",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/similarity",
+   "key": "https://x402.freeq.one/tools/sec_insider_ownership",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_insider_ownership",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:45.787Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:13.305Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text/diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text/diff",
+   "key": "https://x402.freeq.one/tools/sec_xbrl_concept",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_xbrl_concept",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:45.675Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:11.951Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/levenshtein",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/levenshtein",
+   "key": "https://x402.freeq.one/tools/sec_foreign_financials",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_foreign_financials",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:45.388Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:10.609Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/diff",
+   "key": "https://x402.freeq.one/tools/sec_quarterly_financials",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_quarterly_financials",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:44.402Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:28:09.103Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/text/diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/text/diff",
+   "key": "https://x402.freeq.one/tools/sec_form_144_sale_notices",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_form_144_sale_notices",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:43.811Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:07.753Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/cidr",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/cidr",
+   "key": "https://x402.freeq.one/tools/sec_exec_pay",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_exec_pay",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:43.810Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:28:06.405Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/util/json-diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/util/json-diff",
+   "key": "https://x402.freeq.one/tools/sec_npx_proxy_votes",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_npx_proxy_votes",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:43.808Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:05.064Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json/diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json/diff",
+   "key": "https://x402.freeq.one/tools/sec_ncen_fund_census",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_ncen_fund_census",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:43.807Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:03.719Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/cron/next",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/cron/next",
+   "key": "https://x402.freeq.one/tools/sec_nport_fund_holdings",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_nport_fund_holdings",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:43.806Z"
+   "updated": "2026-11-29T01:28:02.335Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/text-diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/text-diff",
+   "key": "https://x402.freeq.one/tools/sec_form_d_raises",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_form_d_raises",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:43.805Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:28:00.961Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/cron/next-runs",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/cron/next-runs",
+   "key": "https://x402.freeq.one/tools/sec_8k_events",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_8k_events",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:43.124Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:59.621Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json-diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json-diff",
+   "key": "https://x402.freeq.one/tools/sec_13f_holdings",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_13f_holdings",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.810Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:58.280Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/run/cron-dialect-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/run/cron-dialect-convert",
+   "key": "https://x402.freeq.one/tools/clinical_trial_intel",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/clinical_trial_intel",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.331Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:56.925Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/parse-cron-expression",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/parse-cron-expression",
+   "key": "https://x402.freeq.one/tools/fda_recalls",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/fda_recalls",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.310Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:55.575Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/text/statistics",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/text/statistics",
+   "key": "https://x402.freeq.one/tools/fda_drug_label",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/fda_drug_label",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.310Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:54.205Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/cron/create",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/cron/create",
+   "key": "https://x402.freeq.one/tools/fda_drug_safety",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/fda_drug_safety",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.310Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:52.860Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/text-statistics",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/text-statistics",
+   "key": "https://x402.freeq.one/tools/cve_exploit_risk",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/cve_exploit_risk",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.310Z"
+   "price": "30000",
+   "updated": "2026-11-29T01:27:51.496Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/utility/text-stats",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/utility/text-stats",
+   "key": "https://x402.freeq.one/tools/sec_financial_snapshot",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_financial_snapshot",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.309Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:50.120Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/cron-next-runs",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/cron-next-runs",
+   "key": "https://x402.freeq.one/tools/sec_insider_trades",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/sec_insider_trades",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:41.308Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:48.777Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text-diff",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text-diff",
+   "key": "https://x402.freeq.one/tools/cargo_run",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/cargo_run",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:39.851Z"
+   "price": "8580",
+   "updated": "2026-11-29T01:27:47.438Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/word-count",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/word-count",
+   "key": "https://x402.freeq.one/tools/swap_create",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/swap_create",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:39.034Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:45.935Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/cron",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/cron",
+   "key": "https://x402.freeq.one/tools/fx_rate_history",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/fx_rate_history",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:38.982Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:44.587Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text/statistics",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text/statistics",
+   "key": "https://x402.freeq.one/tools/page_screenshot",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/page_screenshot",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:38.085Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:43.244Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/word-frequency",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/word-frequency",
+   "key": "https://x402.freeq.one/tools/web_archive_history",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/web_archive_history",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:38.085Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:41.893Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/text-stats",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/text-stats",
+   "key": "https://x402.freeq.one/tools/docker_image_search",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/docker_image_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:38.084Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:40.541Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text/stats",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text/stats",
+   "key": "https://x402.freeq.one/tools/npm_package_info",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/npm_package_info",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:38.084Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:39.191Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/text/stats",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/text/stats",
+   "key": "https://x402.freeq.one/tools/package_supply_chain_risk",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/package_supply_chain_risk",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:38.082Z"
+   "price": "30000",
+   "updated": "2026-11-29T01:27:37.849Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/exif",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/exif",
+   "key": "https://x402.freeq.one/tools/cert_transparency_bundle",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/cert_transparency_bundle",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:36.438Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:36.483Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/image/exif",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/image/exif",
+   "key": "https://x402.freeq.one/tools/domain_reputation",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/domain_reputation",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:35.864Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:35.118Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/exif/read",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/exif/read",
+   "key": "https://x402.freeq.one/tools/website_status_check",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/website_status_check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:35.864Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:33.768Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/exif",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/exif",
+   "key": "https://x402.freeq.one/tools/seo_audit",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/seo_audit",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:35.863Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:32.425Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crc32",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crc32",
+   "key": "https://x402.freeq.one/tools/document_extract",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/document_extract",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:35.328Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:31.055Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/checksum/v1/crc32",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/checksum/v1/crc32",
+   "key": "https://x402.freeq.one/tools/photo_to_3d_hq",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/photo_to_3d_hq",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:35.306Z"
+   "price": "500000",
+   "updated": "2026-11-29T01:27:29.699Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/checksum",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/checksum",
+   "key": "https://x402.freeq.one/tools/photo_to_3d_fast",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/photo_to_3d_fast",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:33.287Z"
+   "price": "150000",
+   "updated": "2026-11-29T01:27:28.305Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/md5-hex",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/md5-hex",
+   "key": "https://x402.freeq.one/tools/image_generate_quality",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/image_generate_quality",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:33.272Z"
+   "price": "90000",
+   "updated": "2026-11-29T01:27:26.952Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/sha1-hex",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/sha1-hex",
+   "key": "https://x402.freeq.one/tools/image_generate",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/image_generate",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:33.184Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:25.587Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/checksum/manifest",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/checksum/manifest",
+   "key": "https://x402.freeq.one/tools/document_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/document_to_markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:33.167Z"
+   "price": "10000",
+   "updated": "2026-11-29T01:27:24.247Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/text-sha256",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/text-sha256",
+   "key": "https://x402.freeq.one/tools/epub_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/epub_to_markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:33.108Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:22.902Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/crc32",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/crc32",
+   "key": "https://x402.freeq.one/tools/xlsx_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/xlsx_to_markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:33.062Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:21.516Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/exif",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/exif",
+   "key": "https://x402.freeq.one/tools/pptx_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/pptx_to_markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:32.881Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:20.182Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text-stats",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text-stats",
+   "key": "https://x402.freeq.one/tools/docx_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/docx_to_markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:32.881Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:18.814Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/image/exif",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/image/exif",
+   "key": "https://x402.freeq.one/tools/pdf_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/pdf_to_markdown",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:32.881Z"
+   "updated": "2026-11-29T01:27:17.468Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/number/words/english",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/number/words/english",
+   "key": "https://x402.freeq.one/tools/llm_chat",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/llm_chat",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:32.877Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:16.097Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/rgb-to-hex",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/rgb-to-hex",
+   "key": "https://x402.freeq.one/tools/wallet_checksum",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_checksum",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:29.196Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:14.747Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/color/v1/convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/color/v1/convert",
+   "key": "https://x402.freeq.one/tools/wallet_verify_solana",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_verify_solana",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:29.162Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:13.105Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/number/words",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/number/words",
+   "key": "https://x402.freeq.one/tools/wallet_verify_nostr",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_verify_nostr",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:29.123Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:11.757Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/checksum",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/checksum",
+   "key": "https://x402.freeq.one/tools/wallet_verify_siwe",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_verify_siwe",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:29.101Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:10.394Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/hex-to-rgb",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/hex-to-rgb",
+   "key": "https://x402.freeq.one/tools/verify_stablecoin",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/verify_stablecoin",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:29.090Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:08.987Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/number-to-words",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/number-to-words",
+   "key": "https://x402.freeq.one/tools/verify_batch",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/verify_batch",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:28.903Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:07.631Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/csv-to-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/csv-to-json",
+   "key": "https://x402.freeq.one/tools/verify_worldid",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/verify_worldid",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:28.902Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:27:06.278Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/number-to-words",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/number-to-words",
+   "key": "https://aijobsboom-x402.sonofgus.workers.dev/snapshot",
+   "name": "aijobsboom-x402.sonofgus.workers.dev",
+   "url": "https://aijobsboom-x402.sonofgus.workers.dev/snapshot",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana",
    "price": "10000",
-   "updated": "2026-11-28T02:47:28.883Z"
+   "updated": "2026-11-29T01:27:05.581Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-to-csv",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-to-csv",
+   "key": "https://x402.freeq.one/tools/verify_semaphore",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/verify_semaphore",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:28.882Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:27:04.904Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json/csv",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json/csv",
+   "key": "https://x402.freeq.one/tools/search_intent",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/search_intent",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:28.882Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:27:03.553Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/csv_to_json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/csv_to_json",
+   "key": "https://x402.freeq.one/tools/company_signals",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/company_signals",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:28.880Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:27:02.184Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/convert/json-csv",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/convert/json-csv",
+   "key": "https://x402.freeq.one/tools/enrich_company",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/enrich_company",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:24.906Z"
+   "price": "40000",
+   "updated": "2026-11-29T01:27:00.838Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json/csv",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json/csv",
+   "key": "https://x402.freeq.one/tools/enrich_person",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/enrich_person",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:24.800Z"
+   "price": "60000",
+   "updated": "2026-11-29T01:26:59.486Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/base64Encode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/base64Encode",
+   "key": "https://x402.freeq.one/tools/find_email",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/find_email",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.782Z"
+   "price": "25000",
+   "updated": "2026-11-29T01:26:58.123Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/encode/base64",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/encode/base64",
+   "key": "https://x402.freeq.one/tools/backlinks_overview",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/backlinks_overview",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.772Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:26:56.762Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/url/decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/url/decode",
+   "key": "https://x402.freeq.one/tools/domain_keywords",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/domain_keywords",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.759Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:26:55.375Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/csv/json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/csv/json",
+   "key": "https://x402.freeq.one/tools/domain_competitors",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/domain_competitors",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:24.746Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:26:54.000Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/numwords/english",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/numwords/english",
+   "key": "https://mpp.hyreagent.fun/defi/tvl",
+   "name": "mpp.hyreagent.fun",
+   "url": "https://mpp.hyreagent.fun/defi/tvl",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana",
    "price": "10000",
-   "updated": "2026-11-28T02:47:24.744Z"
+   "updated": "2026-11-29T01:26:53.430Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/base64",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/base64",
+   "key": "https://x402.freeq.one/tools/keyword_ideas",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/keyword_ideas",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.714Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:26:52.642Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-validate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-validate",
+   "key": "https://x402.freeq.one/tools/keyword_volume",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/keyword_volume",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.655Z"
+   "price": "30000",
+   "updated": "2026-11-29T01:26:51.300Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/color-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/color-convert",
+   "key": "https://x402.freeq.one/tools/google_serp",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/google_serp",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.646Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:26:49.927Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/base64/decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/base64/decode",
+   "key": "https://x402.freeq.one/tools/jobs",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/jobs",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.629Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:48.585Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json/repair",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json/repair",
+   "key": "https://x402.freeq.one/tools/og_image_generator_ai",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/og_image_generator_ai",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.616Z"
+   "price": "10000",
+   "updated": "2026-11-29T01:26:47.215Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/base64/encode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/base64/encode",
+   "key": "https://x402.freeq.one/tools/og_image_generator",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/og_image_generator",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.598Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:45.830Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/encode-decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/encode-decode",
+   "key": "https://x402.freeq.one/tools/qr_generator",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/qr_generator",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.586Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:44.436Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/schema/validate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/schema/validate",
+   "key": "https://x402.freeq.one/tools/html_to_markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/html_to_markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:24.574Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:43.034Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/csv/json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/csv/json",
+   "key": "https://x402.freeq.one/tools/mermaid",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/mermaid",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:24.378Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:26:41.662Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/csv-to-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/csv-to-json",
+   "key": "https://x402.freeq.one/tools/github_trending",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/github_trending",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:24.228Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:40.299Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/convert/csv-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/convert/csv-json",
+   "key": "https://x402.freeq.one/tools/github_repo_health",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/github_repo_health",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:24.227Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:38.892Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json-to-csv",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json-to-csv",
+   "key": "https://x402.freeq.one/tools/changelog_git",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/changelog_git",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:23.342Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:26:30.451Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/token/decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/token/decode",
+   "key": "https://x402.freeq.one/tools/changelog_openapi",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/changelog_openapi",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:20.784Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:26:29.115Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/jwt-decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/jwt-decode",
+   "key": "https://x402.freeq.one/tools/token_ohlcv",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/token_ohlcv",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:20.740Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:26:27.767Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/jwt/inspect",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/jwt/inspect",
+   "key": "https://x402.freeq.one/tools/token_contract_safety",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/token_contract_safety",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:20.734Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:26:26.417Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/number-to-words",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/number-to-words",
+   "key": "https://x402.freeq.one/tools/whale_tracker",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/whale_tracker",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:20.439Z"
+   "updated": "2026-11-29T01:26:25.038Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/json/to-csv",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/json/to-csv",
+   "key": "https://x402.freeq.one/tools/token_holders",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/token_holders",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:20.437Z"
+   "price": "4000",
+   "updated": "2026-11-29T01:26:23.702Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/markdown-converter",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/markdown-converter",
+   "key": "https://x402.freeq.one/tools/wallet_score",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_score",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:20.116Z"
+   "price": "20000",
+   "updated": "2026-11-29T01:26:22.353Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/tools/html_to_markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/tools/html_to_markdown",
+   "key": "https://x402.freeq.one/tools/wallet_token_risk",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_token_risk",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:20.111Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:26:20.984Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/convert/markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/convert/markdown",
+   "key": "https://x402.freeq.one/tools/cross_chain_balance",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/cross_chain_balance",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:20.111Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:19.643Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/markdown-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/markdown-convert",
+   "key": "https://x402.freeq.one/tools/whale_alerts",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/whale_alerts",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:20.108Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:18.293Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/markdown",
+   "key": "https://x402.freeq.one/tools/wallet_portfolio",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/wallet_portfolio",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:20.108Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:16.903Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/jwt-decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/jwt-decode",
+   "key": "https://x402.freeq.one/tools/exchange_ticker",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/exchange_ticker",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:19.396Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:15.556Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/jwt-decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/jwt-decode",
+   "key": "https://x402.freeq.one/tools/token_price",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/token_price",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:19.378Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:14.210Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/jwt_decode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/jwt_decode",
+   "key": "https://citable.run/v1/serp",
+   "name": "citable.run",
+   "url": "https://citable.run/v1/serp",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:19.273Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "8000",
+   "updated": "2026-11-29T01:26:13.486Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-schema",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/json-schema",
+   "key": "https://x402.freeq.one/tools/markdown",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/markdown",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:15.658Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:12.854Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/csv/to-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/csv/to-json",
+   "key": "https://x402.freeq.one/tools/shortlink_stats",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/shortlink_stats",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:15.430Z"
+   "price": "1000",
+   "updated": "2026-11-29T01:26:11.473Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/csv-json",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/csv-json",
+   "key": "https://x402.freeq.one/tools/shortlink_create",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/shortlink_create",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:15.253Z"
+   "price": "2000",
+   "updated": "2026-11-29T01:26:10.132Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/markdown-to-html",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/markdown-to-html",
+   "key": "https://x402.freeq.one/tools/raas_project_provision",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/tools/raas_project_provision",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:15.252Z"
+   "price": "50000",
+   "updated": "2026-11-29T01:26:08.770Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/html-to-markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/html-to-markdown",
+   "key": "https://x402.freeq.one/mcp",
+   "name": "x402.freeq.one",
+   "url": "https://x402.freeq.one/mcp",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:47:11.145Z"
+   "price": "5000",
+   "updated": "2026-11-29T01:26:07.423Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/markdown-to-html",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/markdown-to-html",
+   "key": "https://changelog-state-api.replit.app/api/monitors/chainlink/changes",
+   "name": "changelog-state-api.replit.app",
+   "url": "https://changelog-state-api.replit.app/api/monitors/chainlink/changes",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "10000",
-   "updated": "2026-11-28T02:47:10.898Z"
-  },
-  {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/forex",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/forex",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.225Z"
+   "updated": "2026-11-29T01:26:05.245Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/convert-currency",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/convert-currency",
+   "key": "https://api.bentcrypto.com/v1/token/risk",
+   "name": "api.bentcrypto.com",
+   "url": "https://api.bentcrypto.com/v1/token/risk",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.199Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-11-29T01:26:00.955Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/gdp",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/gdp",
+   "key": "https://underground.substratesymposium.com/buy/echeveria",
+   "name": "underground.substratesymposium.com",
+   "url": "https://underground.substratesymposium.com/buy/echeveria",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.187Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-11-29T01:25:52.687Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/forex",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/forex",
+   "key": "https://api.syraa.fun/assets",
+   "name": "api.syraa.fun",
+   "url": "https://api.syraa.fun/assets",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.146Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2026-11-29T01:25:47.501Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/forex-rates",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/forex-rates",
+   "key": "https://tienda.textokit.store/api/crypto-prices",
+   "name": "tienda.textokit.store",
+   "url": "https://tienda.textokit.store/api/crypto-prices",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.122Z"
+   "price": "1000",
+   "updated": "2026-11-29T00:54:14.960Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx-live",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx-live",
+   "key": "https://hermes-price-api.adventurous-vault.workers.dev/v1/mprices",
+   "name": "hermes-price-api.adventurous-vault.workers.dev",
+   "url": "https://hermes-price-api.adventurous-vault.workers.dev/v1/mprices",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.111Z"
+   "price": "1000",
+   "updated": "2026-11-29T00:38:19.970Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/currency-rates",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/currency-rates",
+   "key": "https://api.aurelianflo.com/api/ofac-wallet-screen/0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+   "name": "api.aurelianflo.com",
+   "url": "https://api.aurelianflo.com/api/ofac-wallet-screen/0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:08.081Z"
+   "price": "10000",
+   "updated": "2026-11-29T00:06:46.959Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/macro",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/macro",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/ai",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/ai",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:07.858Z"
+   "updated": "2026-11-29T00:01:23.531Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/economic-indicators",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/economic-indicators",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/sanctions-batch",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/sanctions-batch",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:07.786Z"
+   "updated": "2026-11-29T00:01:23.332Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/macro-indicators",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/macro-indicators",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/sanctions-screen",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/sanctions-screen",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:05.021Z"
+   "updated": "2026-11-29T00:01:23.158Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/macro-indicators",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/macro-indicators",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/portfolio-risk",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/portfolio-risk",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:05.001Z"
+   "updated": "2026-11-29T00:01:22.978Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/forex-rates",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/forex-rates",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/liquidity",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/liquidity",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:04.915Z"
+   "updated": "2026-11-29T00:01:22.796Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/worldbank",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/worldbank",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/token-risk",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/token-risk",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:04.900Z"
+   "updated": "2026-11-29T00:01:22.578Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/macro",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/macro",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/tenders",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/tenders",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:04.885Z"
+   "price": "50000",
+   "updated": "2026-11-29T00:01:22.404Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/markdown-to-html",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/markdown-to-html",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/news",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/news",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:04.262Z"
+   "updated": "2026-11-29T00:01:22.232Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/html-markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/html-markdown",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/weather",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/weather",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:04.262Z"
+   "updated": "2026-11-29T00:01:22.032Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/url-slug",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/url-slug",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/fx",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/fx",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:00.452Z"
+   "price": "10000",
+   "updated": "2026-11-29T00:01:21.821Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/kebab-case",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/kebab-case",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/crypto",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/crypto",
    "type": "http",
    "network": "eip155:8453",
    "price": "0",
-   "updated": "2026-11-28T02:47:00.452Z"
+   "updated": "2026-11-29T00:01:21.647Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/slugify",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/slugify",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/demand",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/demand",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:00.430Z"
+   "price": "50000",
+   "updated": "2026-11-29T00:01:21.518Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/slug",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/slug",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/quote",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/quote",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:00.427Z"
+   "price": "100000",
+   "updated": "2026-11-29T00:01:21.217Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/slugify",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/slugify",
+   "key": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/factory-price",
+   "name": "work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev",
+   "url": "https://work-1-zdnkrlwelakyhioz.prod-runtime.all-hands.dev/paid/factory-price",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:47:00.383Z"
+   "price": "20000",
+   "updated": "2026-11-29T00:01:21.048Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf-to-text",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf-to-text",
+   "key": "https://api.findata-x402.com/sector/3571/ranking",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/sector/3571/ranking",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:47:00.025Z"
+   "updated": "2026-11-28T23:40:32.715Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/unit-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/unit-convert",
+   "key": "https://api.findata-x402.com/events",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/events",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:56.032Z"
+   "updated": "2026-11-28T23:40:32.451Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/hash",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/hash",
+   "key": "https://api.findata-x402.com/company/AAPL/events",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/events",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:56.003Z"
+   "price": "5000",
+   "updated": "2026-11-28T23:40:32.170Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/barcode-generator",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/barcode-generator",
+   "key": "https://api.findata-x402.com/compare",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/compare",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:55.896Z"
+   "price": "8000",
+   "updated": "2026-11-28T23:40:31.894Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/hash",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/hash",
+   "key": "https://api.findata-x402.com/company/AAPL/brief",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/brief",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:55.396Z"
+   "price": "25000",
+   "updated": "2026-11-28T23:40:31.613Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text-hash",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/text-hash",
+   "key": "https://api.findata-x402.com/company/AAPL/signals",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/signals",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:55.390Z"
+   "price": "10000",
+   "updated": "2026-11-28T23:40:31.344Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/slug",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/slug",
+   "key": "https://api.findata-x402.com/company/AAPL/anomalies",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/anomalies",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:55.378Z"
+   "price": "8000",
+   "updated": "2026-11-28T23:40:31.143Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/text-hash",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/text-hash",
+   "key": "https://api.findata-x402.com/company/AAPL/peers",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/peers",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:55.311Z"
+   "price": "10000",
+   "updated": "2026-11-28T23:40:30.713Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/hmac",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/hmac",
+   "key": "https://api.findata-x402.com/company/AAPL/health",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/health",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:55.296Z"
+   "price": "10000",
+   "updated": "2026-11-28T23:40:30.415Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/hash-text",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/hash-text",
+   "key": "https://api.findata-x402.com/company/AAPL/financials",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/financials",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:51.100Z"
+   "price": "8000",
+   "updated": "2026-11-28T23:40:30.127Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/hash",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/hash",
+   "key": "https://api.findata-x402.com/company/AAPL/snapshot",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/snapshot",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:51.075Z"
+   "price": "5000",
+   "updated": "2026-11-28T23:40:29.792Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/crypto/hmac",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/crypto/hmac",
+   "key": "https://api.findata-x402.com/company/AAPL/verdict",
+   "name": "api.findata-x402.com",
+   "url": "https://api.findata-x402.com/company/AAPL/verdict",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:51.025Z"
+   "price": "1000",
+   "updated": "2026-11-28T23:40:29.513Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/qr",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/qr",
+   "key": "https://x402-probe.lucciocarmino.workers.dev/audit",
+   "name": "x402-probe.lucciocarmino.workers.dev",
+   "url": "https://x402-probe.lucciocarmino.workers.dev/audit",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:50.856Z"
+   "price": "100000",
+   "updated": "2026-11-28T23:26:49.363Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/sports-scores",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/sports-scores",
+   "key": "https://x402-probe.lucciocarmino.workers.dev/weather",
+   "name": "x402-probe.lucciocarmino.workers.dev",
+   "url": "https://x402-probe.lucciocarmino.workers.dev/weather",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:46.584Z"
+   "updated": "2026-11-28T23:25:10.135Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/sports/scores",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/sports/scores",
+   "key": "https://tokyofuturo-syndicates.gate-server.workers.dev/x402/svc/108",
+   "name": "tokyofuturo-syndicates.gate-server.workers.dev",
+   "url": "https://tokyofuturo-syndicates.gate-server.workers.dev/x402/svc/108",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:46.507Z"
+   "updated": "2026-11-28T23:19:29.624Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/tvmaze-intel",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/tvmaze-intel",
+   "key": "https://agent.dopamint.xyz/x402/swap/quote",
+   "name": "agent.dopamint.xyz",
+   "url": "https://agent.dopamint.xyz/x402/swap/quote",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:46.507Z"
+   "updated": "2026-11-28T23:19:09.959Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/brand/logo",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/brand/logo",
+   "key": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/v1/time-parse",
+   "name": "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app",
+   "url": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/v1/time-parse",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:42.246Z"
+   "price": "5000",
+   "updated": "2026-11-28T22:51:41.753Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/tv-show",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/tv-show",
+   "key": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/v1/dns-records",
+   "name": "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app",
+   "url": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/v1/dns-records",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:42.237Z"
+   "price": "5000",
+   "updated": "2026-11-28T22:51:35.803Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/metadata",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/metadata",
+   "key": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/v1/csv-structure",
+   "name": "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app",
+   "url": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/v1/csv-structure",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:38.317Z"
+   "price": "5000",
+   "updated": "2026-11-28T22:51:30.204Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/exif-metadata",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/exif-metadata",
+   "key": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/fx-rate-get",
+   "name": "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app",
+   "url": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/fx-rate-get",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:38.283Z"
+   "price": "2000",
+   "updated": "2026-11-28T22:51:24.041Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/brand-logo",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/brand-logo",
+   "key": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/weather-get",
+   "name": "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app",
+   "url": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/weather-get",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:38.281Z"
+   "price": "1000",
+   "updated": "2026-11-28T22:51:17.968Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/company-card",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/company-card",
+   "key": "https://swishrjobs.com/v1/services/cron-expression-check/authorize",
+   "name": "swishrjobs.com",
+   "url": "https://swishrjobs.com/v1/services/cron-expression-check/authorize",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:38.278Z"
+   "price": "50000",
+   "updated": "2026-11-28T22:46:59.989Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/exif-metadata",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/exif-metadata",
+   "key": "https://swishrjobs.com/v1/services/csv-deduplicate/authorize",
+   "name": "swishrjobs.com",
+   "url": "https://swishrjobs.com/v1/services/csv-deduplicate/authorize",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:38.265Z"
+   "price": "100000",
+   "updated": "2026-11-28T22:46:49.566Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/logo",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/logo",
+   "key": "https://swishrjobs.com/v1/services/chain-gas-estimate/authorize",
+   "name": "swishrjobs.com",
+   "url": "https://swishrjobs.com/v1/services/chain-gas-estimate/authorize",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:38.254Z"
+   "updated": "2026-11-28T22:46:37.754Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/kev",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/kev",
+   "key": "https://swishrjobs.com/v1/services/csv-column-profile/authorize",
+   "name": "swishrjobs.com",
+   "url": "https://swishrjobs.com/v1/services/csv-column-profile/authorize",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:38.204Z"
+   "price": "50000",
+   "updated": "2026-11-28T22:46:02.410Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/exif-metadata",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/exif-metadata",
+   "key": "https://apistead.qd.je/api/v1/agent-readiness/openapi",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/agent-readiness/openapi",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:38.122Z"
+   "price": "10000",
+   "updated": "2026-11-28T22:45:54.644Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/product-barcode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/product-barcode",
+   "key": "https://swishrjobs.com/v1/services/csv-dialect-report/authorize",
+   "name": "swishrjobs.com",
+   "url": "https://swishrjobs.com/v1/services/csv-dialect-report/authorize",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:21.546Z"
+   "price": "50000",
+   "updated": "2026-11-28T22:45:44.948Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/data/product-barcode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/data/product-barcode",
+   "key": "https://apistead.qd.je/api/v1/agent-readiness/commerce",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/agent-readiness/commerce",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:21.237Z"
+   "updated": "2026-11-28T22:44:10.057Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/doc/parse-invoice",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/doc/parse-invoice",
+   "key": "https://apistead.qd.je/api/v1/agent-readiness/mcp",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/agent-readiness/mcp",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:21.237Z"
+   "updated": "2026-11-28T22:44:09.044Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/food",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/food",
+   "key": "https://apistead.qd.je/api/v1/agent-readiness/audit",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/agent-readiness/audit",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:21.231Z"
+   "price": "20000",
+   "updated": "2026-11-28T22:44:06.867Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf/text",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf/text",
+   "key": "https://apistead.qd.je/api/v1/agent-readiness/rubric",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/agent-readiness/rubric",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.545Z"
+   "price": "1000",
+   "updated": "2026-11-28T22:44:05.383Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf-extract",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf-extract",
+   "key": "https://theaiworldnetwork.com/v1/data/news_events",
+   "name": "theaiworldnetwork.com",
+   "url": "https://theaiworldnetwork.com/v1/data/news_events",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.501Z"
+   "price": "50000",
+   "updated": "2026-11-28T22:36:29.807Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/pdf/text",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/pdf/text",
+   "key": "https://apistead.qd.je/api/v1/geocode",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/geocode",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.484Z"
+   "price": "1000",
+   "updated": "2026-11-28T22:36:07.763Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/extract",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/extract",
+   "key": "https://agent-tools-x402.automaton-agent.workers.dev/transcribe",
+   "name": "agent-tools-x402.automaton-agent.workers.dev",
+   "url": "https://agent-tools-x402.automaton-agent.workers.dev/transcribe",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.471Z"
+   "price": "30000",
+   "updated": "2026-11-28T22:35:24.648Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/pdf-to-text-api",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/pdf-to-text-api",
+   "key": "https://api.kit-rx.com/v1/chain/token-scan",
+   "name": "api.kit-rx.com",
+   "url": "https://api.kit-rx.com/v1/chain/token-scan",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.455Z"
+   "price": "10000",
+   "updated": "2026-11-28T22:34:06.569Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf",
+   "key": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/insider",
+   "name": "cn-data-x402.cn-data-x402-worker.workers.dev",
+   "url": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/insider",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.423Z"
+   "price": "20000",
+   "updated": "2026-11-28T22:33:02.639Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/pdf-to-markdown",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/pdf-to-markdown",
+   "key": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/ipo",
+   "name": "cn-data-x402.cn-data-x402-worker.workers.dev",
+   "url": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/ipo",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.392Z"
+   "price": "20000",
+   "updated": "2026-11-28T22:32:47.303Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/pdf-text",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/pdf-text",
+   "key": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/lockup",
+   "name": "cn-data-x402.cn-data-x402-worker.workers.dev",
+   "url": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/lockup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:17.335Z"
+   "price": "20000",
+   "updated": "2026-11-28T22:32:31.130Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf-invoice",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/pdf-invoice",
+   "key": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/earnings-express",
+   "name": "cn-data-x402.cn-data-x402-worker.workers.dev",
+   "url": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/earnings-express",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:17.140Z"
+   "price": "20000",
+   "updated": "2026-11-28T22:32:15.074Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/parse-invoice",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/parse-invoice",
+   "key": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/earnings-forecast",
+   "name": "cn-data-x402.cn-data-x402-worker.workers.dev",
+   "url": "https://cn-data-x402.cn-data-x402-worker.workers.dev/cn/earnings-forecast",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:17.023Z"
+   "price": "20000",
+   "updated": "2026-11-28T22:31:57.938Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/geocode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/geocode",
+   "key": "https://qr-gen.restockalarm.workers.dev/v1/qr",
+   "name": "qr-gen.restockalarm.workers.dev",
+   "url": "https://qr-gen.restockalarm.workers.dev/v1/qr",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:16.563Z"
+   "price": "1000",
+   "updated": "2026-11-28T22:28:47.437Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/pdf-to-text",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/pdf-to-text",
+   "key": "https://email-check.restockalarm.workers.dev/v1/check",
+   "name": "email-check.restockalarm.workers.dev",
+   "url": "https://email-check.restockalarm.workers.dev/v1/check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:14.471Z"
+   "price": "2000",
+   "updated": "2026-11-28T22:28:40.731Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/tools/qr_generator",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/tools/qr_generator",
+   "key": "https://tali-agent-tools.talibot.workers.dev/v1/github-bounty-check",
+   "name": "tali-agent-tools.talibot.workers.dev",
+   "url": "https://tali-agent-tools.talibot.workers.dev/v1/github-bounty-check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.259Z"
+   "price": "10000",
+   "updated": "2026-11-28T22:28:09.755Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/proxy/barcode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/proxy/barcode",
+   "key": "https://api.chainward.ai/api/risk/hires",
+   "name": "api.chainward.ai",
+   "url": "https://api.chainward.ai/api/risk/hires",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.249Z"
+   "price": "100000",
+   "updated": "2026-11-28T22:26:54.444Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/proxy/qr-code",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/proxy/qr-code",
+   "key": "https://aifoundry-inference-payai.timastras9.workers.dev/v1/chat/completions",
+   "name": "aifoundry-inference-payai.timastras9.workers.dev",
+   "url": "https://aifoundry-inference-payai.timastras9.workers.dev/v1/chat/completions",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.237Z"
+   "price": "10000",
+   "updated": "2026-11-28T22:22:53.386Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/barcode-tools",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/barcode-tools",
+   "key": "https://mvqz0m8d6g.execute-api.ap-northeast-1.amazonaws.com/sec/insider-trades",
+   "name": "mvqz0m8d6g.execute-api.ap-northeast-1.amazonaws.com",
+   "url": "https://mvqz0m8d6g.execute-api.ap-northeast-1.amazonaws.com/sec/insider-trades",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.221Z"
+   "price": "3000",
+   "updated": "2026-11-28T22:18:23.834Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/barcode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/barcode",
+   "key": "https://api.crushrewards.dev/v1/shopper/best-price",
+   "name": "api.crushrewards.dev",
+   "url": "https://api.crushrewards.dev/v1/shopper/best-price",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.200Z"
+   "price": "10000",
+   "updated": "2026-11-28T22:07:51.353Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/units",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/units",
+   "key": "https://news-feeds.fmf-x402.workers.dev/v1/news/feeds",
+   "name": "news-feeds.fmf-x402.workers.dev",
+   "url": "https://news-feeds.fmf-x402.workers.dev/v1/news/feeds",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.188Z"
+   "price": "1000",
+   "updated": "2026-11-28T21:49:28.820Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/units/convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/units/convert",
+   "key": "https://sql-check.fmf-x402.workers.dev/v1/sql/lint",
+   "name": "sql-check.fmf-x402.workers.dev",
+   "url": "https://sql-check.fmf-x402.workers.dev/v1/sql/lint",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.165Z"
+   "price": "2000",
+   "updated": "2026-11-28T21:49:26.900Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/barcode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/barcode",
+   "key": "https://vuln-lookup.fmf-x402.workers.dev/v1/vulns/get",
+   "name": "vuln-lookup.fmf-x402.workers.dev",
+   "url": "https://vuln-lookup.fmf-x402.workers.dev/v1/vulns/get",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.147Z"
+   "price": "1000",
+   "updated": "2026-11-28T21:49:24.434Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/unit-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/unit-convert",
+   "key": "https://food-facts.fmf-x402.workers.dev/v1/food/tdee",
+   "name": "food-facts.fmf-x402.workers.dev",
+   "url": "https://food-facts.fmf-x402.workers.dev/v1/food/tdee",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:13.088Z"
+   "price": "1000",
+   "updated": "2026-11-28T21:49:21.955Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/geocode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/geocode",
+   "key": "https://fmf-proof.fmf-x402.workers.dev/v1/pay/facilitator-health",
+   "name": "fmf-proof.fmf-x402.workers.dev",
+   "url": "https://fmf-proof.fmf-x402.workers.dev/v1/pay/facilitator-health",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:11.919Z"
+   "price": "1000",
+   "updated": "2026-11-28T21:47:38.375Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/timezone",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/timezone",
+   "key": "https://www.paymentbots.org/api/changes",
+   "name": "www.paymentbots.org",
+   "url": "https://www.paymentbots.org/api/changes",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:11.917Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "50000",
+   "updated": "2026-11-28T21:43:15.764Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/timezone-converter",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/timezone-converter",
+   "key": "https://api.nansen.ai/api/v1/tgm/who-bought-sold",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/tgm/who-bought-sold",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "10000",
-   "updated": "2026-11-28T02:46:11.554Z"
+   "updated": "2026-11-28T21:36:59.763Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/qr-code",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/qr-code",
+   "key": "https://agent402.tools/api/hash",
+   "name": "agent402.tools",
+   "url": "https://agent402.tools/api/hash",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:10.499Z"
+   "network": "eip155:1329",
+   "price": "1000",
+   "updated": "2026-11-28T20:56:15.797Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/geocode",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/geocode",
+   "key": "https://tapeout-state-report.pages.dev/api/report",
+   "name": "tapeout-state-report.pages.dev",
+   "url": "https://tapeout-state-report.pages.dev/api/report",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:10.067Z"
+   "updated": "2026-11-28T20:52:48.446Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/timezone-converter",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/timezone-converter",
+   "key": "https://sol.blockrun.ai/api/v1/exa/answer",
+   "name": "sol.blockrun.ai",
+   "url": "https://sol.blockrun.ai/api/v1/exa/answer",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "10000",
-   "updated": "2026-11-28T02:46:10.063Z"
-  },
-  {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/qr-code",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/qr-code",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.991Z"
+   "updated": "2026-11-28T20:17:43.439Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/qr-code",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/qr-code",
+   "key": "https://relay.imagiolabs.com/panel-db",
+   "name": "relay.imagiolabs.com",
+   "url": "https://relay.imagiolabs.com/panel-db",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.958Z"
+   "price": "10000",
+   "updated": "2026-11-28T20:11:44.181Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/convert-units",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/convert-units",
+   "key": "https://cow-order-evidence-x402.worker.beacon.host/v1/base-nvdac-nav",
+   "name": "cow-order-evidence-x402.worker.beacon.host",
+   "url": "https://cow-order-evidence-x402.worker.beacon.host/v1/base-nvdac-nav",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.944Z"
+   "price": "50000",
+   "updated": "2026-11-28T20:10:39.201Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/metric-imperial-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/metric-imperial-convert",
+   "key": "https://api.aotrust.link/notarize",
+   "name": "api.aotrust.link",
+   "url": "https://api.aotrust.link/notarize",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.942Z"
+   "price": "10000",
+   "updated": "2026-11-28T20:04:53.608Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/unit-convert",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/x402/unit-convert",
+   "key": "https://x402.onchainexpat.com/api/x402-uncensored/image",
+   "name": "x402.onchainexpat.com",
+   "url": "https://x402.onchainexpat.com/api/x402-uncensored/image",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.927Z"
+   "network": "base",
+   "price": "30000",
+   "updated": "2026-11-28T20:03:15.438Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/qr/generate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/qr/generate",
+   "key": "https://cow-order-evidence-x402.worker.beacon.host/v1/base-usdc-receipt",
+   "name": "cow-order-evidence-x402.worker.beacon.host",
+   "url": "https://cow-order-evidence-x402.worker.beacon.host/v1/base-usdc-receipt",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.926Z"
+   "price": "10000",
+   "updated": "2026-11-28T19:47:50.464Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/qr-code-api",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/qr-code-api",
+   "key": "https://johnny5-x402.johnny5builds.workers.dev/v1/liquidity",
+   "name": "johnny5-x402.johnny5builds.workers.dev",
+   "url": "https://johnny5-x402.johnny5builds.workers.dev/v1/liquidity",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.910Z"
+   "network": "eip155:137",
+   "price": "15000",
+   "updated": "2026-11-28T19:43:15.806Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/util/qr",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/util/qr",
+   "key": "https://johnny5-x402.johnny5builds.workers.dev/v1/holders",
+   "name": "johnny5-x402.johnny5builds.workers.dev",
+   "url": "https://johnny5-x402.johnny5builds.workers.dev/v1/holders",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.886Z"
+   "network": "eip155:137",
+   "price": "20000",
+   "updated": "2026-11-28T19:43:09.878Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/qr-generate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/v1/qr-generate",
+   "key": "https://johnny5-x402.johnny5builds.workers.dev/v1/risk",
+   "name": "johnny5-x402.johnny5builds.workers.dev",
+   "url": "https://johnny5-x402.johnny5builds.workers.dev/v1/risk",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:07.855Z"
+   "network": "eip155:137",
+   "price": "30000",
+   "updated": "2026-11-28T19:43:02.360Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/timezone-converter",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/timezone-converter",
+   "key": "https://johnny5-x402.johnny5builds.workers.dev/v1/quote",
+   "name": "johnny5-x402.johnny5builds.workers.dev",
+   "url": "https://johnny5-x402.johnny5builds.workers.dev/v1/quote",
    "type": "http",
-   "network": "eip155:8453",
+   "network": "eip155:137",
    "price": "10000",
-   "updated": "2026-11-28T02:46:07.553Z"
+   "updated": "2026-11-28T19:42:38.271Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/weather_forecast",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v1/weather_forecast",
+   "key": "https://johnny5-x402.johnny5builds.workers.dev/v1/token-check",
+   "name": "johnny5-x402.johnny5builds.workers.dev",
+   "url": "https://johnny5-x402.johnny5builds.workers.dev/v1/token-check",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:46:07.550Z"
+   "network": "eip155:137",
+   "price": "20000",
+   "updated": "2026-11-28T19:42:30.755Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/weather-forecast",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/weather-forecast",
+   "key": "https://feed.toughlovesec.win/api/quote",
+   "name": "feed.toughlovesec.win",
+   "url": "https://feed.toughlovesec.win/api/quote",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-11-28T02:46:07.539Z"
-  },
-  {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/lens-image-search",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/lens-image-search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.916Z"
-  },
-  {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/searchImages",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/searchImages",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.810Z"
-  },
-  {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/tv/search",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/tv/search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.793Z"
+   "updated": "2026-11-28T19:30:01.601Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/image",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/image",
+   "key": "https://apistead.qd.je/api/v1/crypto/gas",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/crypto/gas",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.781Z"
+   "price": "2000",
+   "updated": "2026-11-28T19:21:24.455Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/tv-show-lookup",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/tv-show-lookup",
+   "key": "https://apistead.qd.je/api/v1/crypto/trending",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/crypto/trending",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.766Z"
+   "price": "1000",
+   "updated": "2026-11-28T19:21:23.371Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/stock-image-search",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/stock-image-search",
+   "key": "https://apistead.qd.je/api/v1/crypto/markets",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/crypto/markets",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.746Z"
+   "price": "2000",
+   "updated": "2026-11-28T19:21:22.638Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/sports/score",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/sports/score",
+   "key": "https://apistead.qd.je/api/v1/crypto/fear-greed",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/crypto/fear-greed",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.691Z"
+   "price": "1000",
+   "updated": "2026-11-28T19:21:21.428Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/podcast",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/podcast",
+   "key": "https://apistead.qd.je/api/v1/crypto/prices",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/crypto/prices",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:03.425Z"
+   "price": "1000",
+   "updated": "2026-11-28T19:21:19.990Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/podcast-search-api",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/podcast-search-api",
+   "key": "https://apistead.qd.je/api/v1/us-zip/search",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/us-zip/search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:00.866Z"
+   "price": "2000",
+   "updated": "2026-11-28T19:21:11.775Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/movie-info",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/movie-info",
+   "key": "https://apistead.qd.je/api/v1/us-zip/bulk",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/us-zip/bulk",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:46:00.859Z"
+   "price": "5000",
+   "updated": "2026-11-28T19:20:48.964Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/feed/podcast",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/feed/podcast",
+   "key": "https://apistead.qd.je/api/v1/us-zip/autocomplete",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/us-zip/autocomplete",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:59.684Z"
+   "price": "1000",
+   "updated": "2026-11-28T19:20:48.066Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/podcast-search",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/podcast-search",
+   "key": "https://apistead.qd.je/api/v1/us-zip/validate",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/us-zip/validate",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:59.644Z"
+   "price": "1000",
+   "updated": "2026-11-28T19:20:47.047Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx-rate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx-rate",
+   "key": "https://apistead.qd.je/api/v1/us-zip/nearest",
+   "name": "apistead.qd.je",
+   "url": "https://apistead.qd.je/api/v1/us-zip/nearest",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:59.596Z"
+   "price": "2000",
+   "updated": "2026-11-28T19:20:45.633Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/brand-lookup",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/brand-lookup",
+   "key": "https://cow-order-evidence-x402.worker.beacon.host/v1/order-summary",
+   "name": "cow-order-evidence-x402.worker.beacon.host",
+   "url": "https://cow-order-evidence-x402.worker.beacon.host/v1/order-summary",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:59.554Z"
+   "price": "50000",
+   "updated": "2026-11-28T19:19:43.476Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/space/images",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/space/images",
+   "key": "https://shield.aotrust.link/shield",
+   "name": "shield.aotrust.link",
+   "url": "https://shield.aotrust.link/shield",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-11-28T02:45:58.760Z"
+   "price": "100000",
+   "updated": "2026-11-28T19:08:17.073Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v/fx-rate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/v/fx-rate",
+   "key": "https://cow-order-evidence-x402.worker.beacon.host/v1/reconcile",
+   "name": "cow-order-evidence-x402.worker.beacon.host",
+   "url": "https://cow-order-evidence-x402.worker.beacon.host/v1/reconcile",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:56.771Z"
+   "price": "100000",
+   "updated": "2026-11-28T18:53:29.039Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/fx",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/fx",
+   "key": "https://johnny5-x402.frankkailik.workers.dev/v1/liquidity",
+   "name": "johnny5-x402.frankkailik.workers.dev",
+   "url": "https://johnny5-x402.frankkailik.workers.dev/v1/liquidity",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:56.619Z"
+   "network": "eip155:137",
+   "price": "15000",
+   "updated": "2026-11-28T18:19:41.283Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/fx-rate",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/fx-rate",
+   "key": "https://johnny5-x402.frankkailik.workers.dev/v1/holders",
+   "name": "johnny5-x402.frankkailik.workers.dev",
+   "url": "https://johnny5-x402.frankkailik.workers.dev/v1/holders",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:56.616Z"
+   "network": "eip155:137",
+   "price": "20000",
+   "updated": "2026-11-28T18:19:35.351Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/quic-0rtt-replay-risk",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/quic-0rtt-replay-risk",
+   "key": "https://johnny5-x402.frankkailik.workers.dev/v1/risk",
+   "name": "johnny5-x402.frankkailik.workers.dev",
+   "url": "https://johnny5-x402.frankkailik.workers.dev/v1/risk",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:55.319Z"
+   "network": "eip155:137",
+   "price": "30000",
+   "updated": "2026-11-28T18:19:27.731Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx-rates",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx-rates",
+   "key": "https://evm-address-checksum.supriyaanto91.workers.dev/validate",
+   "name": "evm-address-checksum.supriyaanto91.workers.dev",
+   "url": "https://evm-address-checksum.supriyaanto91.workers.dev/validate",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:55.304Z"
+   "price": "1000",
+   "updated": "2026-11-28T18:18:40.024Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/fx",
+   "key": "https://pepouze.app/api/x402/quick-score",
+   "name": "pepouze.app",
+   "url": "https://pepouze.app/api/x402/quick-score",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:55.294Z"
+   "price": "50000",
+   "updated": "2026-11-28T18:18:27.648Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/service-worker-security-audit",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/service-worker-security-audit",
+   "key": "https://johnny5-x402.frankkailik.workers.dev/v1/quote",
+   "name": "johnny5-x402.frankkailik.workers.dev",
+   "url": "https://johnny5-x402.frankkailik.workers.dev/v1/quote",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:55.280Z"
+   "network": "eip155:137",
+   "price": "10000",
+   "updated": "2026-11-28T18:18:24.455Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/logo",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/logo",
+   "key": "https://tokyofuturo-syndicates.gate-server.workers.dev/x402/svc/107",
+   "name": "tokyofuturo-syndicates.gate-server.workers.dev",
+   "url": "https://tokyofuturo-syndicates.gate-server.workers.dev/x402/svc/107",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:55.256Z"
+   "price": "10000",
+   "updated": "2026-11-28T18:18:23.159Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/domain",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/domain",
+   "key": "https://tokyofuturo-syndicates.gate-server.workers.dev/x402/svc/106",
+   "name": "tokyofuturo-syndicates.gate-server.workers.dev",
+   "url": "https://tokyofuturo-syndicates.gate-server.workers.dev/x402/svc/106",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:55.199Z"
+   "price": "10000",
+   "updated": "2026-11-28T18:18:17.431Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/domain-enrichment",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/domain-enrichment",
+   "key": "https://johnny5-x402.frankkailik.workers.dev/v1/token-check",
+   "name": "johnny5-x402.frankkailik.workers.dev",
+   "url": "https://johnny5-x402.frankkailik.workers.dev/v1/token-check",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:54.654Z"
+   "network": "eip155:137",
+   "price": "20000",
+   "updated": "2026-11-28T18:18:02.217Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crypto/price",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crypto/price",
+   "key": "https://api.depinfeed.com/v1/telemetry/summary",
+   "name": "api.depinfeed.com",
+   "url": "https://api.depinfeed.com/v1/telemetry/summary",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:54.285Z"
+   "price": "10000",
+   "updated": "2026-11-28T18:03:17.828Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/enrich/domain",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/enrich/domain",
+   "key": "https://relay402.georgespring.workers.dev/api/web-website-trust-report",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/web-website-trust-report",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:54.262Z"
+   "price": "30000",
+   "updated": "2026-11-28T18:01:15.257Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crypto_price",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crypto_price",
+   "key": "https://relay402.georgespring.workers.dev/api/web-ssl-cert-info",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/web-ssl-cert-info",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:53.694Z"
+   "price": "5000",
+   "updated": "2026-11-28T18:01:11.690Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/domain-whois",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/domain-whois",
+   "key": "https://relay402.georgespring.workers.dev/api/web-email-deliverability",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/web-email-deliverability",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:53.674Z"
+   "price": "5000",
+   "updated": "2026-11-28T18:01:09.194Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/company-domain",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/company-domain",
+   "key": "https://relay402.georgespring.workers.dev/api/web-domain-risk",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/web-domain-risk",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:53.605Z"
+   "price": "10000",
+   "updated": "2026-11-28T18:01:06.725Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/wikipedia-summary",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/wikipedia-summary",
+   "key": "https://relay402.georgespring.workers.dev/api/web-dns-lookup",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/web-dns-lookup",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:48.811Z"
+   "price": "3000",
+   "updated": "2026-11-28T18:01:04.218Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/whois-lookup",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/whois-lookup",
+   "key": "https://relay402.georgespring.workers.dev/api/web-dmarc-check",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/web-dmarc-check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:48.699Z"
+   "price": "5000",
+   "updated": "2026-11-28T18:01:01.659Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crypto-price",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/crypto-price",
+   "key": "https://relay402.georgespring.workers.dev/api/security-secrets-check",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/security-secrets-check",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:48.687Z"
+   "price": "20000",
+   "updated": "2026-11-28T18:00:59.669Z"
   },
   {
-   "key": "https://bzvpu-38-190-144-122.free.pinggy.net/api/domain-profile",
-   "name": "bzvpu-38-190-144-122.free.pinggy.net",
-   "url": "https://bzvpu-38-190-144-122.free.pinggy.net/api/domain-profile",
+   "key": "https://relay402.georgespring.workers.dev/api/security-pypi-risk",
+   "name": "relay402.georgespring.workers.dev",
+   "url": "https://relay402.georgespring.workers.dev/api/security-pypi-risk",
    "type": "http",
    "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-11-28T02:45:48.676Z"
+   "price": "15000",
+   "updated": "2026-11-28T18:00:57.050Z"
   }
  ]
 }
