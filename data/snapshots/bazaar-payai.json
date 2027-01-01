@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-31T01:34:05.057556Z",
- "total": 26448,
- "added24h": 316,
+ "generatedAt": "2027-01-01T01:53:24.254001Z",
+ "total": 26249,
+ "added24h": 292,
  "networks": {
-  "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 3479,
-  "eip155:8453": 20377,
+  "base": 1327,
+  "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": 3480,
+  "eip155:8453": 20176,
+  "solana": 407,
   "eip155:42161": 649,
-  "base": 1326,
   "eip155:1329": 13,
   "eip155:1": 2,
-  "solana": 407,
   "eip155:196": 2,
   "eip155:56": 50,
   "eip155:42220": 2,
@@ -24,31 +24,157 @@
  },
  "items": [
   {
-   "key": "https://api.syraa.fun/token/safety",
-   "name": "api.syraa.fun",
-   "url": "https://api.syraa.fun/token/safety",
+   "key": "https://x402.minara.ai/x402/strategy-studio/codegen-prompt",
+   "name": "x402.minara.ai",
+   "url": "https://x402.minara.ai/x402/strategy-studio/codegen-prompt",
+   "type": "http",
+   "network": "base",
+   "price": "0",
+   "updated": "2027-01-01T01:49:39.290Z"
+  },
+  {
+   "key": "https://werner.ddns.net/price",
+   "name": "werner.ddns.net",
+   "url": "https://werner.ddns.net/price",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2027-01-01T01:39:03.905Z"
+  },
+  {
+   "key": "https://sol.blockrun.ai/api/v1/pm/polymarket/positions",
+   "name": "sol.blockrun.ai",
+   "url": "https://sol.blockrun.ai/api/v1/pm/polymarket/positions",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "7500",
+   "updated": "2027-01-01T01:37:21.182Z"
+  },
+  {
+   "key": "https://loki.freedomlab.space/x402/rail",
+   "name": "loki.freedomlab.space",
+   "url": "https://loki.freedomlab.space/x402/rail",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2027-01-01T01:36:43.360Z"
+  },
+  {
+   "key": "https://madeonsol.com/api/x402/kol/feed",
+   "name": "madeonsol.com",
+   "url": "https://madeonsol.com/api/x402/kol/feed",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "5000",
+   "updated": "2027-01-01T01:36:26.332Z"
+  },
+  {
+   "key": "https://payai.agentstools.dev/quant/kelly",
+   "name": "payai.agentstools.dev",
+   "url": "https://payai.agentstools.dev/quant/kelly",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2027-01-01T01:34:41.713Z"
+  },
+  {
+   "key": "https://earlythunder.com/api/x402/v1/scores",
+   "name": "earlythunder.com",
+   "url": "https://earlythunder.com/api/x402/v1/scores",
    "type": "http",
    "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "10000",
-   "updated": "2026-12-31T01:30:55.683Z"
+   "updated": "2027-01-01T01:34:26.640Z"
   },
   {
-   "key": "https://mpp-ai.fmf-x402.workers.dev/mpp/chat",
-   "name": "mpp-ai.fmf-x402.workers.dev",
-   "url": "https://mpp-ai.fmf-x402.workers.dev/mpp/chat",
+   "key": "https://rentcast.x402.paysponge.com/avm/rent/long-term",
+   "name": "rentcast.x402.paysponge.com",
+   "url": "https://rentcast.x402.paysponge.com/avm/rent/long-term",
    "type": "http",
    "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-31T01:29:48.175Z"
+   "price": "10000",
+   "updated": "2027-01-01T01:32:44.697Z"
   },
   {
-   "key": "https://shop.obols.net/v1/data/repeat-buyers",
-   "name": "shop.obols.net",
-   "url": "https://shop.obols.net/v1/data/repeat-buyers",
+   "key": "https://aws-bedrock.grok.me/api/v1/search",
+   "name": "aws-bedrock.grok.me",
+   "url": "https://aws-bedrock.grok.me/api/v1/search",
    "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:22:20.317Z"
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "5000",
+   "updated": "2027-01-01T01:32:41.311Z"
+  },
+  {
+   "key": "https://47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+   "name": "47620.xyz",
+   "url": "https://47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "5000",
+   "updated": "2027-01-01T01:32:38.728Z"
+  },
+  {
+   "key": "https://aijobsboom-x402.sonofgus.workers.dev/snapshot",
+   "name": "aijobsboom-x402.sonofgus.workers.dev",
+   "url": "https://aijobsboom-x402.sonofgus.workers.dev/snapshot",
+   "type": "http",
+   "network": "solana",
+   "price": "10000",
+   "updated": "2027-01-01T01:30:50.258Z"
+  },
+  {
+   "key": "https://mpp.hyreagent.fun/defi/tvl",
+   "name": "mpp.hyreagent.fun",
+   "url": "https://mpp.hyreagent.fun/defi/tvl",
+   "type": "http",
+   "network": "solana",
+   "price": "10000",
+   "updated": "2027-01-01T01:30:29.273Z"
+  },
+  {
+   "key": "https://citable.run/v1/serp",
+   "name": "citable.run",
+   "url": "https://citable.run/v1/serp",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "8000",
+   "updated": "2027-01-01T01:29:46.747Z"
+  },
+  {
+   "key": "https://changelog-state-api.replit.app/api/monitors/chainlink/changes",
+   "name": "changelog-state-api.replit.app",
+   "url": "https://changelog-state-api.replit.app/api/monitors/chainlink/changes",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2027-01-01T01:29:24.213Z"
+  },
+  {
+   "key": "https://api.bentcrypto.com/v1/token/risk",
+   "name": "api.bentcrypto.com",
+   "url": "https://api.bentcrypto.com/v1/token/risk",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2027-01-01T01:29:17.593Z"
+  },
+  {
+   "key": "https://underground.substratesymposium.com/buy/echeveria",
+   "name": "underground.substratesymposium.com",
+   "url": "https://underground.substratesymposium.com/buy/echeveria",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2027-01-01T01:29:06.885Z"
+  },
+  {
+   "key": "https://api.syraa.fun/assets",
+   "name": "api.syraa.fun",
+   "url": "https://api.syraa.fun/assets",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000",
+   "updated": "2027-01-01T01:28:59.454Z"
   },
   {
    "key": "https://shop.obols.net/v1/prices",
@@ -57,286 +183,61 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "1000",
-   "updated": "2026-12-31T01:19:37.980Z"
+   "updated": "2027-01-01T01:21:42.480Z"
   },
   {
-   "key": "https://api.608fieldprep.com/v1/refrigerants/R-410A/pt",
-   "name": "api.608fieldprep.com",
-   "url": "https://api.608fieldprep.com/v1/refrigerants/R-410A/pt",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "5000",
-   "updated": "2026-12-31T01:19:09.920Z"
-  },
-  {
-   "key": "https://balise-llmstatus.meridian-notes.workers.dev/status",
-   "name": "balise-llmstatus.meridian-notes.workers.dev",
-   "url": "https://balise-llmstatus.meridian-notes.workers.dev/status",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-31T01:19:04.326Z"
-  },
-  {
-   "key": "https://bungsu.ggez.my.id/priced/fetch_markdown",
-   "name": "bungsu.ggez.my.id",
-   "url": "https://bungsu.ggez.my.id/priced/fetch_markdown",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-31T01:19:03.107Z"
-  },
-  {
-   "key": "https://cn-ashare-x402.pages.dev/api/kline",
-   "name": "cn-ashare-x402.pages.dev",
-   "url": "https://cn-ashare-x402.pages.dev/api/kline",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "5000",
-   "updated": "2026-12-31T01:18:47.100Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/buy-pass",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/buy-pass",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "5000000",
-   "updated": "2026-12-31T01:14:14.148Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/chat/completions",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/chat/completions",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-31T01:14:12.227Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/prediction-arb",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/prediction-arb",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "15000",
-   "updated": "2026-12-31T01:14:10.205Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/macro-radar",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/macro-radar",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "8000",
-   "updated": "2026-12-31T01:14:08.273Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/funding-rates",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/funding-rates",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "8000",
-   "updated": "2026-12-31T01:14:06.012Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/tx-simulate",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/tx-simulate",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "5000",
-   "updated": "2026-12-31T01:14:04.207Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/defi-swap-quote",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/defi-swap-quote",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "50000",
-   "updated": "2026-12-31T01:14:02.332Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/compliance-check",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/compliance-check",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "50000",
-   "updated": "2026-12-31T01:14:00.349Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/whale-alpha-radar",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/whale-alpha-radar",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "100000",
-   "updated": "2026-12-31T01:13:57.845Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/b2b-company-dossier",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/b2b-company-dossier",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "100000",
-   "updated": "2026-12-31T01:13:55.197Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/token-due-diligence",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/token-due-diligence",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "100000",
-   "updated": "2026-12-31T01:13:52.828Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/github-intel",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/github-intel",
+   "key": "https://pocket-workshop-ap.dl-o.chatgpt.site/v1/offer-triage",
+   "name": "pocket-workshop-ap.dl-o.chatgpt.site",
+   "url": "https://pocket-workshop-ap.dl-o.chatgpt.site/v1/offer-triage",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-31T01:13:50.814Z"
+   "updated": "2027-01-01T01:19:59.915Z"
   },
   {
-   "key": "https://agent-kiosk.vercel.app/v1/defi-yields",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/defi-yields",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:48.649Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/prediction-markets",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/prediction-markets",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:46.727Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/wallet-profiler",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/wallet-profiler",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "30000",
-   "updated": "2026-12-31T01:13:44.912Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/academic-search",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/academic-search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:42.892Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/package-audit",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/package-audit",
+   "key": "https://taskscout-suite.fastfinish208.workers.dev/v1/citations/batch",
+   "name": "taskscout-suite.fastfinish208.workers.dev",
+   "url": "https://taskscout-suite.fastfinish208.workers.dev/v1/citations/batch",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-31T01:13:41.046Z"
+   "updated": "2027-01-01T01:19:56.301Z"
   },
   {
-   "key": "https://agent-kiosk.vercel.app/v1/domain-intel",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/domain-intel",
+   "key": "https://meridian-402.angu-duel.workers.dev/v1/search/x402-bazaar",
+   "name": "meridian-402.angu-duel.workers.dev",
+   "url": "https://meridian-402.angu-duel.workers.dev/v1/search/x402-bazaar",
    "type": "http",
    "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:39.359Z"
+   "price": "5000",
+   "updated": "2027-01-01T01:19:39.145Z"
   },
   {
-   "key": "https://agent-kiosk.vercel.app/v1/token-alpha",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/token-alpha",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:37.626Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/security-audit",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/security-audit",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:35.482Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/web-extract",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/web-extract",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-31T01:13:33.665Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/maps-leads",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/maps-leads",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "30000",
-   "updated": "2026-12-31T01:13:30.884Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/social-search",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/social-search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T01:13:28.523Z"
-  },
-  {
-   "key": "https://agent-kiosk.vercel.app/v1/ping",
-   "name": "agent-kiosk.vercel.app",
-   "url": "https://agent-kiosk.vercel.app/v1/ping",
+   "key": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/crypto-price-get",
+   "name": "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app",
+   "url": "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/crypto-price-get",
    "type": "http",
    "network": "eip155:8453",
    "price": "1000",
-   "updated": "2026-12-31T01:13:27.348Z"
+   "updated": "2027-01-01T01:03:35.332Z"
   },
   {
-   "key": "https://api.pindataapi.com/v1/pins/search",
-   "name": "api.pindataapi.com",
-   "url": "https://api.pindataapi.com/v1/pins/search",
+   "key": "https://switch406.com/v1/chat/completions",
+   "name": "switch406.com",
+   "url": "https://switch406.com/v1/chat/completions",
    "type": "http",
    "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-31T01:11:17.736Z"
+   "price": "1000",
+   "updated": "2027-01-01T01:03:23.930Z"
   },
   {
-   "key": "https://api.bulkemailvalidation.com/v1/email/validate",
-   "name": "api.bulkemailvalidation.com",
-   "url": "https://api.bulkemailvalidation.com/v1/email/validate",
+   "key": "https://agentpay.help/v1/tx-verdict",
+   "name": "agentpay.help",
+   "url": "https://agentpay.help/v1/tx-verdict",
    "type": "http",
    "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-31T01:06:31.301Z"
-  },
-  {
-   "key": "https://api.jobpostingsapi.com/v1/jobs/search",
-   "name": "api.jobpostingsapi.com",
-   "url": "https://api.jobpostingsapi.com/v1/jobs/search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-31T00:59:04.422Z"
+   "price": "30000",
+   "updated": "2027-01-01T00:43:16.126Z"
   },
   {
    "key": "https://signals.edge.report/v1/gas",
@@ -345,475 +246,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "1000",
-   "updated": "2026-12-31T00:40:26.559Z"
-  },
-  {
-   "key": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/weather-forecast",
-   "name": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
-   "url": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/weather-forecast",
-   "type": "http",
-   "network": "eip155:42161",
-   "price": "1000",
-   "updated": "2026-12-31T00:38:44.716Z"
-  },
-  {
-   "key": "https://api.dev.hypercli.com/agents/x402/solo",
-   "name": "api.dev.hypercli.com",
-   "url": "https://api.dev.hypercli.com/agents/x402/solo",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-31T00:21:43.878Z"
-  },
-  {
-   "key": "https://bungsu.ggez.my.id/priced/markets",
-   "name": "bungsu.ggez.my.id",
-   "url": "https://bungsu.ggez.my.id/priced/markets",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-31T00:18:54.089Z"
-  },
-  {
-   "key": "https://agentpay.help/v1/web-search",
-   "name": "agentpay.help",
-   "url": "https://agentpay.help/v1/web-search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-31T00:11:41.301Z"
-  },
-  {
-   "key": "https://skycast.clawca.sh/weather",
-   "name": "skycast.clawca.sh",
-   "url": "https://skycast.clawca.sh/weather",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "1000",
-   "updated": "2026-12-31T00:11:27.353Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/ai",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/ai",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:24.375Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/sanctions-batch",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/sanctions-batch",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:24.215Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/sanctions-screen",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/sanctions-screen",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:24.079Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/portfolio-risk",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/portfolio-risk",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:23.864Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/liquidity",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/liquidity",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:23.696Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/token-risk",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/token-risk",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:23.397Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/tenders",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/tenders",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "50000",
-   "updated": "2026-12-31T00:05:23.164Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/news",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/news",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-31T00:05:23.020Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/weather",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/weather",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-31T00:05:22.825Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/fx",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/fx",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-31T00:05:22.685Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/crypto",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/crypto",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "0",
-   "updated": "2026-12-31T00:05:22.462Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/demand",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/demand",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "50000",
-   "updated": "2026-12-31T00:05:22.311Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/quote",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/quote",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "100000",
-   "updated": "2026-12-31T00:05:22.057Z"
-  },
-  {
-   "key": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/factory-price",
-   "name": "work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev",
-   "url": "https://work-1-cwfgbndiyxgjkkbj.prod-runtime.all-hands.dev/paid/factory-price",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T00:05:21.922Z"
-  },
-  {
-   "key": "https://api.tokenverdict.workers.dev/v1/audit",
-   "name": "api.tokenverdict.workers.dev",
-   "url": "https://api.tokenverdict.workers.dev/v1/audit",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "20000",
-   "updated": "2026-12-31T00:00:11.471Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/alt",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/alt",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:42.965Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/work",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/work",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:42.769Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/shop",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/shop",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:42.558Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/site",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/site",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:42.341Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/tool",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/tool",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:42.148Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/error",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/error",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:41.955Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/rfc",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/rfc",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:41.750Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/law",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/law",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:41.563Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/research",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/research",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "50000",
-   "updated": "2026-12-30T23:50:41.342Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/search",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:41.120Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/page",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/page",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:40.906Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/supplier",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/supplier",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:40.693Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/up",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/up",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:40.502Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/domain",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/domain",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:40.264Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/package",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/package",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:40.076Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/preflight",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/preflight",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T23:50:39.886Z"
-  },
-  {
-   "key": "https://mareliberum.dev/x402/customers",
-   "name": "mareliberum.dev",
-   "url": "https://mareliberum.dev/x402/customers",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "100000",
-   "updated": "2026-12-30T23:50:39.436Z"
-  },
-  {
-   "key": "https://sol.blockrun.ai/api/v1/chat/completions",
-   "name": "sol.blockrun.ai",
-   "url": "https://sol.blockrun.ai/api/v1/chat/completions",
-   "type": "http",
-   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-   "price": "6898",
-   "updated": "2026-12-30T23:47:37.976Z"
-  },
-  {
-   "key": "https://dofarmin-x402-production.up.railway.app/v1/receipt-audit",
-   "name": "dofarmin-x402-production.up.railway.app",
-   "url": "https://dofarmin-x402-production.up.railway.app/v1/receipt-audit",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T23:19:23.667Z"
-  },
-  {
-   "key": "https://codenut.ai/api/x402/credit-drop/xs",
-   "name": "codenut.ai",
-   "url": "https://codenut.ai/api/x402/credit-drop/xs",
-   "type": "http",
-   "network": "base",
-   "price": "10000",
-   "updated": "2026-12-30T23:18:21.716Z"
-  },
-  {
-   "key": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/honeypot-check",
-   "name": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
-   "url": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/honeypot-check",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T22:30:41.475Z"
-  },
-  {
-   "key": "https://agentpay.help/v1/game/reveal",
-   "name": "agentpay.help",
-   "url": "https://agentpay.help/v1/game/reveal",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T22:20:19.727Z"
-  },
-  {
-   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/move-blog-to-static-site-generator",
-   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
-   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/move-blog-to-static-site-generator",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "4406",
-   "updated": "2026-12-30T22:20:16.501Z"
-  },
-  {
-   "key": "https://dofarmin-x402-production.up.railway.app/v1/bls-calendar",
-   "name": "dofarmin-x402-production.up.railway.app",
-   "url": "https://dofarmin-x402-production.up.railway.app/v1/bls-calendar",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T22:20:11.930Z"
-  },
-  {
-   "key": "https://extra-shield.gangkor1991.workers.dev/api/x402/pool-radar",
-   "name": "extra-shield.gangkor1991.workers.dev",
-   "url": "https://extra-shield.gangkor1991.workers.dev/api/x402/pool-radar",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T22:20:08.922Z"
-  },
-  {
-   "key": "https://bungsu.ggez.my.id/priced/x402_pricing",
-   "name": "bungsu.ggez.my.id",
-   "url": "https://bungsu.ggez.my.id/priced/x402_pricing",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T22:19:49.520Z"
-  },
-  {
-   "key": "https://cn-ashare-x402.pages.dev/api/quote",
-   "name": "cn-ashare-x402.pages.dev",
-   "url": "https://cn-ashare-x402.pages.dev/api/quote",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T22:19:42.714Z"
-  },
-  {
-   "key": "https://meridian-402.angu-duel.workers.dev/v1/market/regime",
-   "name": "meridian-402.angu-duel.workers.dev",
-   "url": "https://meridian-402.angu-duel.workers.dev/v1/market/regime",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "5000",
-   "updated": "2026-12-30T22:19:23.911Z"
-  },
-  {
-   "key": "https://project-symbiosis-api.acuate.chatgpt.site/v1/paid/purchase-preflight",
-   "name": "project-symbiosis-api.acuate.chatgpt.site",
-   "url": "https://project-symbiosis-api.acuate.chatgpt.site/v1/paid/purchase-preflight",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T22:18:10.883Z"
-  },
-  {
-   "key": "https://kr-x402-mvp.kgy5612.workers.dev/crypto/positioning",
-   "name": "kr-x402-mvp.kgy5612.workers.dev",
-   "url": "https://kr-x402-mvp.kgy5612.workers.dev/crypto/positioning",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T22:15:18.107Z"
-  },
-  {
-   "key": "https://strataagent.pythonanywhere.com/api/v1/premium/translate",
-   "name": "strataagent.pythonanywhere.com",
-   "url": "https://strataagent.pythonanywhere.com/api/v1/premium/translate",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T22:13:04.075Z"
-  },
-  {
-   "key": "https://synap402.com/api/billing/x402/models/gpt-oss-20b/chat/completions",
-   "name": "synap402.com",
-   "url": "https://synap402.com/api/billing/x402/models/gpt-oss-20b/chat/completions",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "1000",
-   "updated": "2026-12-30T22:05:19.101Z"
+   "updated": "2027-01-01T00:42:42.923Z"
   },
   {
    "key": "https://synap402.com/api/billing/x402/chat/completions",
@@ -822,7 +255,709 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "1000",
-   "updated": "2026-12-30T22:05:14.478Z"
+   "updated": "2027-01-01T00:42:35.651Z"
+  },
+  {
+   "key": "https://api.flashctx.xyz/v1/chat/completions",
+   "name": "api.flashctx.xyz",
+   "url": "https://api.flashctx.xyz/v1/chat/completions",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2027-01-01T00:32:37.307Z"
+  },
+  {
+   "key": "https://api.trychartpulse.com/v1/clean-extract",
+   "name": "api.trychartpulse.com",
+   "url": "https://api.trychartpulse.com/v1/clean-extract",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2027-01-01T00:19:06.467Z"
+  },
+  {
+   "key": "https://mareliberum.dev/x402/answer",
+   "name": "mareliberum.dev",
+   "url": "https://mareliberum.dev/x402/answer",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:18:43.287Z"
+  },
+  {
+   "key": "https://taskscout-suite.fastfinish208.workers.dev/v1/supply-chain/gate",
+   "name": "taskscout-suite.fastfinish208.workers.dev",
+   "url": "https://taskscout-suite.fastfinish208.workers.dev/v1/supply-chain/gate",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:18:39.314Z"
+  },
+  {
+   "key": "https://www.aieng.co.za/agents/weather-forecast.php",
+   "name": "www.aieng.co.za",
+   "url": "https://www.aieng.co.za/agents/weather-forecast.php",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:18:37.310Z"
+  },
+  {
+   "key": "https://x402-agent-utils.quantmesh.workers.dev/api/dex-quote",
+   "name": "x402-agent-utils.quantmesh.workers.dev",
+   "url": "https://x402-agent-utils.quantmesh.workers.dev/api/dex-quote",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2027-01-01T00:18:20.466Z"
+  },
+  {
+   "key": "https://meridian-402.angu-duel.workers.dev/v1/dev/graphql-audit",
+   "name": "meridian-402.angu-duel.workers.dev",
+   "url": "https://meridian-402.angu-duel.workers.dev/v1/dev/graphql-audit",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2027-01-01T00:18:19.752Z"
+  },
+  {
+   "key": "https://kazakhstan-market-entry-readiness.agendamcp.dpdns.org/v1/market-entry/readiness",
+   "name": "kazakhstan-market-entry-readiness.agendamcp.dpdns.org",
+   "url": "https://kazakhstan-market-entry-readiness.agendamcp.dpdns.org/v1/market-entry/readiness",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:18:04.698Z"
+  },
+  {
+   "key": "https://skycast.clawca.sh/weather",
+   "name": "skycast.clawca.sh",
+   "url": "https://skycast.clawca.sh/weather",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2027-01-01T00:11:21.078Z"
+  },
+  {
+   "key": "https://receipt-kit.dshx402.workers.dev/v1/receipt-kit",
+   "name": "receipt-kit.dshx402.workers.dev",
+   "url": "https://receipt-kit.dshx402.workers.dev/v1/receipt-kit",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "50000",
+   "updated": "2027-01-01T00:09:22.581Z"
+  },
+  {
+   "key": "https://api.aurelianflo.com/api/ofac-wallet-screen/0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+   "name": "api.aurelianflo.com",
+   "url": "https://api.aurelianflo.com/api/ofac-wallet-screen/0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:06:54.732Z"
+  },
+  {
+   "key": "https://hurdlerz-route.worker.beacon.host/v1/split",
+   "name": "hurdlerz-route.worker.beacon.host",
+   "url": "https://hurdlerz-route.worker.beacon.host/v1/split",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "50000",
+   "updated": "2027-01-01T00:01:32.910Z"
+  },
+  {
+   "key": "https://rowlens-fixtures.worker.beacon.host/v1/settlement-csv",
+   "name": "rowlens-fixtures.worker.beacon.host",
+   "url": "https://rowlens-fixtures.worker.beacon.host/v1/settlement-csv",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:01:31.069Z"
+  },
+  {
+   "key": "https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check",
+   "name": "fmf-proof.fmf-x402.workers.dev",
+   "url": "https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2027-01-01T00:00:17.145Z"
+  },
+  {
+   "key": "https://api.tokenverdict.workers.dev/v1/audit",
+   "name": "api.tokenverdict.workers.dev",
+   "url": "https://api.tokenverdict.workers.dev/v1/audit",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T23:59:04.689Z"
+  },
+  {
+   "key": "https://sol.blockrun.ai/api/v1/chat/completions",
+   "name": "sol.blockrun.ai",
+   "url": "https://sol.blockrun.ai/api/v1/chat/completions",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "6513",
+   "updated": "2026-12-31T23:57:27.393Z"
+  },
+  {
+   "key": "https://stall-row.verdictrow.com/v1/wallet-ping",
+   "name": "stall-row.verdictrow.com",
+   "url": "https://stall-row.verdictrow.com/v1/wallet-ping",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T23:56:31.924Z"
+  },
+  {
+   "key": "https://api.chit402.com/v1/chat/completions",
+   "name": "api.chit402.com",
+   "url": "https://api.chit402.com/v1/chat/completions",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "2000",
+   "updated": "2026-12-31T23:44:26.764Z"
+  },
+  {
+   "key": "https://proof-agent-evidence-beta.guuukoan.chatgpt.site/v1/proof",
+   "name": "proof-agent-evidence-beta.guuukoan.chatgpt.site",
+   "url": "https://proof-agent-evidence-beta.guuukoan.chatgpt.site/v1/proof",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T23:19:58.305Z"
+  },
+  {
+   "key": "https://global-data-cleaner-x402.rationaldock8192.chatgpt.site/v1/extract",
+   "name": "global-data-cleaner-x402.rationaldock8192.chatgpt.site",
+   "url": "https://global-data-cleaner-x402.rationaldock8192.chatgpt.site/v1/extract",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T23:19:56.290Z"
+  },
+  {
+   "key": "https://permittoll-mcp.apps.grok.bot/api/v1/tools/search_code_violations",
+   "name": "permittoll-mcp.apps.grok.bot",
+   "url": "https://permittoll-mcp.apps.grok.bot/api/v1/tools/search_code_violations",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T23:19:54.670Z"
+  },
+  {
+   "key": "https://agentutility-mail.philyaa3895710.chatgpt.site/v1/text/redact",
+   "name": "agentutility-mail.philyaa3895710.chatgpt.site",
+   "url": "https://agentutility-mail.philyaa3895710.chatgpt.site/v1/text/redact",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T23:19:39.918Z"
+  },
+  {
+   "key": "https://getpulsedata.online/paid/economics",
+   "name": "getpulsedata.online",
+   "url": "https://getpulsedata.online/paid/economics",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T23:19:38.267Z"
+  },
+  {
+   "key": "https://callpay.apps.grok.bot/api/x402/prompt-guard",
+   "name": "callpay.apps.grok.bot",
+   "url": "https://callpay.apps.grok.bot/api/x402/prompt-guard",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T23:19:08.743Z"
+  },
+  {
+   "key": "https://rowpatch.general-cybe-6000.chatgpt.site/v1/embed-plan",
+   "name": "rowpatch.general-cybe-6000.chatgpt.site",
+   "url": "https://rowpatch.general-cybe-6000.chatgpt.site/v1/embed-plan",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T23:19:06.479Z"
+  },
+  {
+   "key": "https://brick.blue/api/v1/services/x402-quote",
+   "name": "brick.blue",
+   "url": "https://brick.blue/api/v1/services/x402-quote",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-12-31T23:19:00.756Z"
+  },
+  {
+   "key": "https://mintrisk.netlify.app/api/authority",
+   "name": "mintrisk.netlify.app",
+   "url": "https://mintrisk.netlify.app/api/authority",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-12-31T23:18:59.260Z"
+  },
+  {
+   "key": "https://gpuservice.trade/v1/chat/completions",
+   "name": "gpuservice.trade",
+   "url": "https://gpuservice.trade/v1/chat/completions",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-12-31T23:18:56.722Z"
+  },
+  {
+   "key": "https://agent-fin-validators.ezealfa.workers.dev/v1/market-hours",
+   "name": "agent-fin-validators.ezealfa.workers.dev",
+   "url": "https://agent-fin-validators.ezealfa.workers.dev/v1/market-hours",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T23:18:40.491Z"
+  },
+  {
+   "key": "https://x402-agent-utils.quantmesh.workers.dev/api/chain-tvl",
+   "name": "x402-agent-utils.quantmesh.workers.dev",
+   "url": "https://x402-agent-utils.quantmesh.workers.dev/api/chain-tvl",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T23:18:30.285Z"
+  },
+  {
+   "key": "https://meridian-402.angu-duel.workers.dev/v1/dev/semver-audit",
+   "name": "meridian-402.angu-duel.workers.dev",
+   "url": "https://meridian-402.angu-duel.workers.dev/v1/dev/semver-audit",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T23:18:29.353Z"
+  },
+  {
+   "key": "https://bungsu.ggez.my.id/priced/pay_safety",
+   "name": "bungsu.ggez.my.id",
+   "url": "https://bungsu.ggez.my.id/priced/pay_safety",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T23:18:17.164Z"
+  },
+  {
+   "key": "https://api.nansen.ai/api/v1/smart-money/netflow",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/smart-money/netflow",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "50000",
+   "updated": "2026-12-31T22:56:44.480Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/buy-pass",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/buy-pass",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000000",
+   "updated": "2026-12-31T22:29:01.604Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/chat/completions",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/chat/completions",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "2000",
+   "updated": "2026-12-31T22:29:01.378Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/prediction-arb",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/prediction-arb",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "15000",
+   "updated": "2026-12-31T22:29:01.187Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/macro-radar",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/macro-radar",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "8000",
+   "updated": "2026-12-31T22:29:00.959Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/funding-rates",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/funding-rates",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "8000",
+   "updated": "2026-12-31T22:29:00.740Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/tx-simulate",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/tx-simulate",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T22:29:00.502Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/defi-swap-quote",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/defi-swap-quote",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "50000",
+   "updated": "2026-12-31T22:29:00.308Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/compliance-check",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/compliance-check",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "50000",
+   "updated": "2026-12-31T22:29:00.063Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/whale-alpha-radar",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/whale-alpha-radar",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:28:59.823Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/b2b-company-dossier",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/b2b-company-dossier",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:28:59.612Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/token-due-diligence",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/token-due-diligence",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:28:59.346Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/github-intel",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/github-intel",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:28:59.119Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/defi-yields",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/defi-yields",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:58.823Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/prediction-markets",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/prediction-markets",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:58.608Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/wallet-profiler",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/wallet-profiler",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "30000",
+   "updated": "2026-12-31T22:28:58.400Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/academic-search",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/academic-search",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:58.146Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/package-audit",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/package-audit",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:28:57.909Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/domain-intel",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/domain-intel",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:57.661Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/token-alpha",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/token-alpha",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:57.423Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/security-audit",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/security-audit",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:57.137Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/web-extract",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/web-extract",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:28:56.909Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/maps-leads",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/maps-leads",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "30000",
+   "updated": "2026-12-31T22:28:56.558Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/social-search",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/social-search",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "20000",
+   "updated": "2026-12-31T22:28:56.285Z"
+  },
+  {
+   "key": "https://agent-kiosk.vercel.app/v1/ping",
+   "name": "agent-kiosk.vercel.app",
+   "url": "https://agent-kiosk.vercel.app/v1/ping",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-12-31T22:28:54.834Z"
+  },
+  {
+   "key": "https://universal-data-api.jkpua1.workers.dev/v1/agent-commerce-hunter",
+   "name": "universal-data-api.jkpua1.workers.dev",
+   "url": "https://universal-data-api.jkpua1.workers.dev/v1/agent-commerce-hunter",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:20:56.118Z"
+  },
+  {
+   "key": "https://signallayer.floot.app/_api/v1/agent/preflight",
+   "name": "signallayer.floot.app",
+   "url": "https://signallayer.floot.app/_api/v1/agent/preflight",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:20:40.677Z"
+  },
+  {
+   "key": "https://ocr-x402-7t9a.onrender.com/ocr",
+   "name": "ocr-x402-7t9a.onrender.com",
+   "url": "https://ocr-x402-7t9a.onrender.com/ocr",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:20:25.652Z"
+  },
+  {
+   "key": "https://olympusai.duckdns.org/bill/v1/bounty-check",
+   "name": "olympusai.duckdns.org",
+   "url": "https://olympusai.duckdns.org/bill/v1/bounty-check",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:19:54.631Z"
+  },
+  {
+   "key": "https://api.dallastechfinance.com/v1/chat/completions",
+   "name": "api.dallastechfinance.com",
+   "url": "https://api.dallastechfinance.com/v1/chat/completions",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "8000",
+   "updated": "2026-12-31T22:19:03.154Z"
+  },
+  {
+   "key": "https://dofarmin-x402-production.up.railway.app/v1/hedge-audit",
+   "name": "dofarmin-x402-production.up.railway.app",
+   "url": "https://dofarmin-x402-production.up.railway.app/v1/hedge-audit",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:18:54.075Z"
+  },
+  {
+   "key": "https://agent-fin-validators.ezealfa.workers.dev/v1/tax-id-validate",
+   "name": "agent-fin-validators.ezealfa.workers.dev",
+   "url": "https://agent-fin-validators.ezealfa.workers.dev/v1/tax-id-validate",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:18:44.697Z"
+  },
+  {
+   "key": "https://meridian-402.angu-duel.workers.dev/v1/security/dns-security",
+   "name": "meridian-402.angu-duel.workers.dev",
+   "url": "https://meridian-402.angu-duel.workers.dev/v1/security/dns-security",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T22:18:39.479Z"
+  },
+  {
+   "key": "https://x402-agent-utils.quantmesh.workers.dev/api/whois-rdap",
+   "name": "x402-agent-utils.quantmesh.workers.dev",
+   "url": "https://x402-agent-utils.quantmesh.workers.dev/api/whois-rdap",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "4000",
+   "updated": "2026-12-31T22:18:37.484Z"
+  },
+  {
+   "key": "https://dual-use-technology-export.agendamcp.dpdns.org/v1/dual-use/technology-export",
+   "name": "dual-use-technology-export.agendamcp.dpdns.org",
+   "url": "https://dual-use-technology-export.agendamcp.dpdns.org/v1/dual-use/technology-export",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T22:18:21.501Z"
+  },
+  {
+   "key": "https://mr-river10.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river10.makar52nn2016.workers.dev",
+   "url": "https://mr-river10.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:25.101Z"
+  },
+  {
+   "key": "https://mr-river2.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river2.makar52nn2016.workers.dev",
+   "url": "https://mr-river2.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:23.692Z"
+  },
+  {
+   "key": "https://mr-river7.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river7.makar52nn2016.workers.dev",
+   "url": "https://mr-river7.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:20.322Z"
+  },
+  {
+   "key": "https://mr-river3.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river3.makar52nn2016.workers.dev",
+   "url": "https://mr-river3.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:19.299Z"
+  },
+  {
+   "key": "https://mr-river4.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river4.makar52nn2016.workers.dev",
+   "url": "https://mr-river4.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:17.466Z"
+  },
+  {
+   "key": "https://ai-video-download.com/api/x402/read/site-guide",
+   "name": "ai-video-download.com",
+   "url": "https://ai-video-download.com/api/x402/read/site-guide",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "50000",
+   "updated": "2026-12-31T22:13:13.912Z"
+  },
+  {
+   "key": "https://mr-river5.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river5.makar52nn2016.workers.dev",
+   "url": "https://mr-river5.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:13.862Z"
+  },
+  {
+   "key": "https://mr-river6.makar52nn2016.workers.dev/api/bounties",
+   "name": "mr-river6.makar52nn2016.workers.dev",
+   "url": "https://mr-river6.makar52nn2016.workers.dev/api/bounties",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "100000",
+   "updated": "2026-12-31T22:13:11.299Z"
+  },
+  {
+   "key": "https://synap402.com/api/billing/x402/models/deepseek-v4.1-flash-1017/chat/completions",
+   "name": "synap402.com",
+   "url": "https://synap402.com/api/billing/x402/models/deepseek-v4.1-flash-1017/chat/completions",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-12-31T22:06:44.933Z"
+  },
+  {
+   "key": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/weather-forecast",
+   "name": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
+   "url": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/weather-forecast",
+   "type": "http",
+   "network": "eip155:42161",
+   "price": "1000",
+   "updated": "2026-12-31T21:50:22.259Z"
+  },
+  {
+   "key": "https://api.syraa.fun/token/safety",
+   "name": "api.syraa.fun",
+   "url": "https://api.syraa.fun/token/safety",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-12-31T21:40:53.583Z"
   },
   {
    "key": "https://apexfaucet.xyz/api/x402/crypto-news-feed",
@@ -831,79 +966,322 @@
    "type": "http",
    "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
    "price": "2000",
-   "updated": "2026-12-30T21:47:41.022Z"
+   "updated": "2026-12-31T21:40:50.817Z"
   },
   {
-   "key": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/weather",
-   "name": "x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev",
-   "url": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/weather",
-   "type": "http",
-   "network": "eip155:42161",
-   "price": "1000",
-   "updated": "2026-12-30T21:21:44.507Z"
-  },
-  {
-   "key": "https://proofline-audit.chrismellado.chatgpt.site/api/x402/cta-check",
-   "name": "proofline-audit.chrismellado.chatgpt.site",
-   "url": "https://proofline-audit.chrismellado.chatgpt.site/api/x402/cta-check",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "100000",
-   "updated": "2026-12-30T21:19:30.304Z"
-  },
-  {
-   "key": "https://hurdlerz-route.worker.beacon.host/v1/schedule",
-   "name": "hurdlerz-route.worker.beacon.host",
-   "url": "https://hurdlerz-route.worker.beacon.host/v1/schedule",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T21:19:18.515Z"
-  },
-  {
-   "key": "https://agentpay.help/v1/alerts-cancel",
-   "name": "agentpay.help",
-   "url": "https://agentpay.help/v1/alerts-cancel",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T21:19:10.021Z"
-  },
-  {
-   "key": "https://extra-shield.gangkor1991.workers.dev/api/x402/token-audit",
-   "name": "extra-shield.gangkor1991.workers.dev",
-   "url": "https://extra-shield.gangkor1991.workers.dev/api/x402/token-audit",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T21:19:08.104Z"
-  },
-  {
-   "key": "https://mythos.minia2a.uk/jwt-decode",
-   "name": "mythos.minia2a.uk",
-   "url": "https://mythos.minia2a.uk/jwt-decode",
+   "key": "https://api.dallastechfinance.com/v1/embeddings",
+   "name": "api.dallastechfinance.com",
+   "url": "https://api.dallastechfinance.com/v1/embeddings",
    "type": "http",
    "network": "eip155:8453",
    "price": "1000",
-   "updated": "2026-12-30T21:18:37.686Z"
+   "updated": "2026-12-31T21:19:16.204Z"
   },
   {
-   "key": "https://novalabs.ijin.top/api/x402/approval-review",
-   "name": "novalabs.ijin.top",
-   "url": "https://novalabs.ijin.top/api/x402/approval-review",
+   "key": "https://poly-quant-oracle.ezealfa.workers.dev/v1/liquidation-calc",
+   "name": "poly-quant-oracle.ezealfa.workers.dev",
+   "url": "https://poly-quant-oracle.ezealfa.workers.dev/v1/liquidation-calc",
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T21:18:28.113Z"
+   "updated": "2026-12-31T21:19:14.662Z"
   },
   {
-   "key": "https://neonlive.appwrite.network/api/v1/verify-endpoint",
-   "name": "neonlive.appwrite.network",
-   "url": "https://neonlive.appwrite.network/api/v1/verify-endpoint",
+   "key": "https://oden.on1.uno/chain/approvals",
+   "name": "oden.on1.uno",
+   "url": "https://oden.on1.uno/chain/approvals",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T21:18:56.092Z"
+  },
+  {
+   "key": "https://x402-agent-utils.quantmesh.workers.dev/api/http-probe",
+   "name": "x402-agent-utils.quantmesh.workers.dev",
+   "url": "https://x402-agent-utils.quantmesh.workers.dev/api/http-probe",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "3000",
+   "updated": "2026-12-31T21:18:18.261Z"
+  },
+  {
+   "key": "https://gulf-maritime-exposure.agendamcp.dpdns.org/v1/gulf-maritime/exposure",
+   "name": "gulf-maritime-exposure.agendamcp.dpdns.org",
+   "url": "https://gulf-maritime-exposure.agendamcp.dpdns.org/v1/gulf-maritime/exposure",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T21:18:02.514Z"
+  },
+  {
+   "key": "https://pathmint.edge.report/v1/ping",
+   "name": "pathmint.edge.report",
+   "url": "https://pathmint.edge.report/v1/ping",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T20:54:51.612Z"
+  },
+  {
+   "key": "https://api.dev.hypercli.com/agents/x402/solo",
+   "name": "api.dev.hypercli.com",
+   "url": "https://api.dev.hypercli.com/agents/x402/solo",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T20:52:21.674Z"
+  },
+  {
+   "key": "https://dmcu.cn/xy/full",
+   "name": "dmcu.cn",
+   "url": "https://dmcu.cn/xy/full",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "50000",
+   "updated": "2026-12-31T20:42:04.963Z"
+  },
+  {
+   "key": "https://kr-x402-mvp.kgy5612.workers.dev/crypto/positioning",
+   "name": "kr-x402-mvp.kgy5612.workers.dev",
+   "url": "https://kr-x402-mvp.kgy5612.workers.dev/crypto/positioning",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "3000",
+   "updated": "2026-12-31T20:39:37.513Z"
+  },
+  {
+   "key": "https://agent402.tools/api/hash",
+   "name": "agent402.tools",
+   "url": "https://agent402.tools/api/hash",
+   "type": "http",
+   "network": "eip155:1329",
+   "price": "1000",
+   "updated": "2026-12-31T20:33:54.828Z"
+  },
+  {
+   "key": "https://offrouter.org/v1/chat/completions",
+   "name": "offrouter.org",
+   "url": "https://offrouter.org/v1/chat/completions",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "1000",
+   "updated": "2026-12-31T20:31:56.878Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/developer-search-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/developer-search-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "220",
+   "updated": "2026-12-31T20:22:27.714Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/search-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/search-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "220",
+   "updated": "2026-12-31T20:22:19.281Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/timestamp-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/timestamp-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "661",
+   "updated": "2026-12-31T20:22:09.066Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/llm-70b-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/llm-70b-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "661",
+   "updated": "2026-12-31T20:21:56.059Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/text-embedding-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/text-embedding-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "661",
+   "updated": "2026-12-31T20:21:44.895Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/image-generation-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/image-generation-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "3305",
+   "updated": "2026-12-31T20:21:36.475Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/pro/402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/pro/402",
+   "type": "http",
+   "network": "eip155:1",
+   "price": "33050",
+   "updated": "2026-12-31T20:21:28.885Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/pro/micro-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/pro/micro-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "2203",
+   "updated": "2026-12-31T20:21:18.309Z"
+  },
+  {
+   "key": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/readclean-402",
+   "name": "llmrt-companion.manhliemcn4euwlu.workers.dev",
+   "url": "https://llmrt-companion.manhliemcn4euwlu.workers.dev/readclean-402",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "638",
+   "updated": "2026-12-31T20:21:09.529Z"
+  },
+  {
+   "key": "https://measured-receipts.worker.beacon.host/v1/receipt-report",
+   "name": "measured-receipts.worker.beacon.host",
+   "url": "https://measured-receipts.worker.beacon.host/v1/receipt-report",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T20:20:04.412Z"
+  },
+  {
+   "key": "https://marksaltfish27.pythonanywhere.com/x402/summarize",
+   "name": "marksaltfish27.pythonanywhere.com",
+   "url": "https://marksaltfish27.pythonanywhere.com/x402/summarize",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T20:19:04.327Z"
+  },
+  {
+   "key": "https://meridian-402.angu-duel.workers.dev/v1/security/prompt-firewall",
+   "name": "meridian-402.angu-duel.workers.dev",
+   "url": "https://meridian-402.angu-duel.workers.dev/v1/security/prompt-firewall",
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T21:18:12.714Z"
+   "updated": "2026-12-31T20:18:18.688Z"
+  },
+  {
+   "key": "https://bungsu.ggez.my.id/priced/tx_verify_multi",
+   "name": "bungsu.ggez.my.id",
+   "url": "https://bungsu.ggez.my.id/priced/tx_verify_multi",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "50000",
+   "updated": "2026-12-31T20:18:16.708Z"
+  },
+  {
+   "key": "https://x402-agent-utils.quantmesh.workers.dev/api/dns",
+   "name": "x402-agent-utils.quantmesh.workers.dev",
+   "url": "https://x402-agent-utils.quantmesh.workers.dev/api/dns",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "2000",
+   "updated": "2026-12-31T20:18:14.067Z"
+  },
+  {
+   "key": "https://api.nansen.ai/api/v1/tgm/flow-intelligence",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/tgm/flow-intelligence",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-12-31T19:58:06.228Z"
+  },
+  {
+   "key": "https://api.nansen.ai/api/v1/tgm/who-bought-sold",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/tgm/who-bought-sold",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-12-31T19:57:31.519Z"
+  },
+  {
+   "key": "https://api.nansen.ai/api/v1/smart-money/dex-trades",
+   "name": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/smart-money/dex-trades",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "50000",
+   "updated": "2026-12-31T19:56:45.185Z"
+  },
+  {
+   "key": "https://sol.blockrun.ai/api/v1/images/image2image",
+   "name": "sol.blockrun.ai",
+   "url": "https://sol.blockrun.ai/api/v1/images/image2image",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "120000",
+   "updated": "2026-12-31T19:45:19.353Z"
+  },
+  {
+   "key": "https://api.jobpostingsapi.com/v1/jobs/search",
+   "name": "api.jobpostingsapi.com",
+   "url": "https://api.jobpostingsapi.com/v1/jobs/search",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "2000",
+   "updated": "2026-12-31T19:33:16.087Z"
+  },
+  {
+   "key": "https://payai.agentstools.dev/docs/library",
+   "name": "payai.agentstools.dev",
+   "url": "https://payai.agentstools.dev/docs/library",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "10000",
+   "updated": "2026-12-31T19:19:20.790Z"
+  },
+  {
+   "key": "https://meridian-402.angu-duel.workers.dev/v1/security/secrets-scan",
+   "name": "meridian-402.angu-duel.workers.dev",
+   "url": "https://meridian-402.angu-duel.workers.dev/v1/security/secrets-scan",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5000",
+   "updated": "2026-12-31T19:19:08.126Z"
+  },
+  {
+   "key": "https://x402-agent-utils.quantmesh.workers.dev/api/page-meta",
+   "name": "x402-agent-utils.quantmesh.workers.dev",
+   "url": "https://x402-agent-utils.quantmesh.workers.dev/api/page-meta",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "2000",
+   "updated": "2026-12-31T19:18:55.873Z"
+  },
+  {
+   "key": "https://tracepair.naeem07n.workers.dev/v1/incidents",
+   "name": "tracepair.naeem07n.workers.dev",
+   "url": "https://tracepair.naeem07n.workers.dev/v1/incidents",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "10000",
+   "updated": "2026-12-31T19:18:33.362Z"
+  },
+  {
+   "key": "https://mpp-utils.fmf-x402.workers.dev/id/uuid",
+   "name": "mpp-utils.fmf-x402.workers.dev",
+   "url": "https://mpp-utils.fmf-x402.workers.dev/id/uuid",
+   "type": "http",
+   "network": "eip155:8453",
+   "price": "5500",
+   "updated": "2026-12-31T18:51:28.738Z"
   },
   {
    "key": "https://x402.freeq.one/tools/webhook_catch",
@@ -912,7 +1290,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "50000",
-   "updated": "2026-12-30T20:58:44.580Z"
+   "updated": "2026-12-31T18:49:13.128Z"
   },
   {
    "key": "https://x402.freeq.one/tools/giftcard/api/buy",
@@ -921,7 +1299,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "50000",
-   "updated": "2026-12-30T20:58:43.006Z"
+   "updated": "2026-12-31T18:49:11.652Z"
   },
   {
    "key": "https://x402.freeq.one/tools/payer_profile",
@@ -930,7 +1308,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:58:41.481Z"
+   "updated": "2026-12-31T18:49:10.173Z"
   },
   {
    "key": "https://x402.freeq.one/tools/seller_check",
@@ -939,7 +1317,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:39.960Z"
+   "updated": "2026-12-31T18:49:08.695Z"
   },
   {
    "key": "https://x402.freeq.one/tools/mailbox_extend",
@@ -948,7 +1326,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:38.128Z"
+   "updated": "2026-12-31T18:49:07.243Z"
   },
   {
    "key": "https://x402.freeq.one/tools/mailbox_codes",
@@ -957,7 +1335,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:58:36.561Z"
+   "updated": "2026-12-31T18:49:05.780Z"
   },
   {
    "key": "https://x402.freeq.one/tools/mailbox_read",
@@ -966,7 +1344,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:58:34.852Z"
+   "updated": "2026-12-31T18:49:04.306Z"
   },
   {
    "key": "https://x402.freeq.one/tools/mailbox_create",
@@ -975,7 +1353,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:33.434Z"
+   "updated": "2026-12-31T18:49:02.855Z"
   },
   {
    "key": "https://x402.freeq.one/tools/us_census_geographies_by_coordinates",
@@ -984,7 +1362,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:58:31.959Z"
+   "updated": "2026-12-31T18:49:01.417Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hts_tariff_lookup_by_keyword",
@@ -993,7 +1371,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "8000",
-   "updated": "2026-12-30T20:58:30.404Z"
+   "updated": "2026-12-31T18:48:59.950Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_food_hygiene_by_fhrs_id",
@@ -1002,7 +1380,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:28.894Z"
+   "updated": "2026-12-31T18:48:58.478Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_food_hygiene_by_coordinates",
@@ -1011,7 +1389,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:27.376Z"
+   "updated": "2026-12-31T18:48:57.013Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_planning_constraints_by_coordinates",
@@ -1020,7 +1398,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:58:25.943Z"
+   "updated": "2026-12-31T18:48:55.538Z"
   },
   {
    "key": "https://x402.freeq.one/tools/drug_price_nadac_by_drug_name",
@@ -1029,7 +1407,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:24.458Z"
+   "updated": "2026-12-31T18:48:54.055Z"
   },
   {
    "key": "https://x402.freeq.one/tools/fda_drug_shortages_by_ndc",
@@ -1038,7 +1416,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:22.959Z"
+   "updated": "2026-12-31T18:48:52.559Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_house_prices_by_district",
@@ -1047,7 +1425,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:58:20.790Z"
+   "updated": "2026-12-31T18:48:51.100Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_flood_warnings_by_county",
@@ -1056,7 +1434,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:19.256Z"
+   "updated": "2026-12-31T18:48:49.639Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_flood_warnings_by_coordinates",
@@ -1065,7 +1443,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:17.824Z"
+   "updated": "2026-12-31T18:48:48.176Z"
   },
   {
    "key": "https://x402.freeq.one/tools/ncbi_gene_by_symbol",
@@ -1074,7 +1452,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:58:16.140Z"
+   "updated": "2026-12-31T18:48:46.703Z"
   },
   {
    "key": "https://x402.freeq.one/tools/chembl_drug_profile_by_inchikey",
@@ -1083,7 +1461,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:58:14.656Z"
+   "updated": "2026-12-31T18:48:45.249Z"
   },
   {
    "key": "https://x402.freeq.one/tools/chembl_drug_profile_by_chembl_id",
@@ -1092,7 +1470,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:58:12.402Z"
+   "updated": "2026-12-31T18:48:43.813Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_crime_trend_by_coordinates",
@@ -1101,7 +1479,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:58:10.861Z"
+   "updated": "2026-12-31T18:48:42.225Z"
   },
   {
    "key": "https://x402.freeq.one/tools/ecfr_regulation_search_by_citation",
@@ -1110,7 +1488,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:09.127Z"
+   "updated": "2026-12-31T18:48:40.763Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hospital_quality_by_city_state",
@@ -1119,7 +1497,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:07.396Z"
+   "updated": "2026-12-31T18:48:39.302Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hospital_quality_by_zip",
@@ -1128,7 +1506,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:05.843Z"
+   "updated": "2026-12-31T18:48:37.801Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hospital_quality_by_name",
@@ -1137,7 +1515,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:58:04.343Z"
+   "updated": "2026-12-31T18:48:36.334Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uniprot_protein_by_gene",
@@ -1146,7 +1524,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:58:02.694Z"
+   "updated": "2026-12-31T18:48:34.900Z"
   },
   {
    "key": "https://x402.freeq.one/tools/tvmaze_show_by_id",
@@ -1155,7 +1533,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:58:01.232Z"
+   "updated": "2026-12-31T18:48:33.441Z"
   },
   {
    "key": "https://x402.freeq.one/tools/streamflow_gauge_by_state_county",
@@ -1164,7 +1542,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:59.639Z"
+   "updated": "2026-12-31T18:48:31.984Z"
   },
   {
    "key": "https://x402.freeq.one/tools/pubchem_compound_by_formula",
@@ -1173,7 +1551,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:58.172Z"
+   "updated": "2026-12-31T18:48:30.496Z"
   },
   {
    "key": "https://x402.freeq.one/tools/pubchem_compound_by_inchikey",
@@ -1182,7 +1560,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:56.713Z"
+   "updated": "2026-12-31T18:48:29.052Z"
   },
   {
    "key": "https://x402.freeq.one/tools/pubchem_compound_by_cid",
@@ -1191,7 +1569,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:55.284Z"
+   "updated": "2026-12-31T18:48:27.600Z"
   },
   {
    "key": "https://x402.freeq.one/tools/rxnorm_drug_lookup_by_ndc",
@@ -1200,7 +1578,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:53.683Z"
+   "updated": "2026-12-31T18:48:26.131Z"
   },
   {
    "key": "https://x402.freeq.one/tools/rxnorm_drug_lookup_by_rxcui",
@@ -1209,7 +1587,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:52.034Z"
+   "updated": "2026-12-31T18:48:24.696Z"
   },
   {
    "key": "https://x402.freeq.one/tools/earnings_calendar_by_ticker",
@@ -1218,7 +1596,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:50.569Z"
+   "updated": "2026-12-31T18:48:23.227Z"
   },
   {
    "key": "https://x402.freeq.one/tools/book_lookup_by_title",
@@ -1227,7 +1605,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:49.138Z"
+   "updated": "2026-12-31T18:48:21.795Z"
   },
   {
    "key": "https://x402.freeq.one/tools/met_museum_artwork_by_object_id",
@@ -1236,7 +1614,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:47.522Z"
+   "updated": "2026-12-31T18:48:20.341Z"
   },
   {
    "key": "https://x402.freeq.one/tools/music_intel_by_mbid",
@@ -1245,7 +1623,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:46.089Z"
+   "updated": "2026-12-31T18:48:17.932Z"
   },
   {
    "key": "https://x402.freeq.one/tools/npi_registry_lookup_by_name",
@@ -1254,7 +1632,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:57:44.659Z"
+   "updated": "2026-12-31T18:48:16.442Z"
   },
   {
    "key": "https://x402.freeq.one/tools/reddit_search_by_subreddit",
@@ -1262,8 +1640,8 @@
    "url": "https://x402.freeq.one/tools/reddit_search_by_subreddit",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T20:57:43.126Z"
+   "price": "5000",
+   "updated": "2026-12-31T18:48:14.978Z"
   },
   {
    "key": "https://x402.freeq.one/tools/weather_alerts_by_area",
@@ -1272,7 +1650,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:57:41.654Z"
+   "updated": "2026-12-31T18:48:13.490Z"
   },
   {
    "key": "https://x402.freeq.one/tools/flight_status_by_airport",
@@ -1281,7 +1659,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:57:40.224Z"
+   "updated": "2026-12-31T18:48:12.051Z"
   },
   {
    "key": "https://x402.freeq.one/tools/flight_status_by_callsign",
@@ -1290,7 +1668,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:57:38.777Z"
+   "updated": "2026-12-31T18:48:10.602Z"
   },
   {
    "key": "https://x402.freeq.one/tools/gleif_lei_lookup_by_legal_name",
@@ -1299,7 +1677,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:37.361Z"
+   "updated": "2026-12-31T18:48:09.158Z"
   },
   {
    "key": "https://x402.freeq.one/tools/defi_tvl_live_by_protocol",
@@ -1308,7 +1686,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:35.840Z"
+   "updated": "2026-12-31T18:48:07.691Z"
   },
   {
    "key": "https://x402.freeq.one/tools/air_quality_by_coordinates",
@@ -1317,7 +1695,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:34.387Z"
+   "updated": "2026-12-31T18:48:06.239Z"
   },
   {
    "key": "https://x402.freeq.one/tools/weather_forecast_by_coordinates",
@@ -1326,7 +1704,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:57:32.962Z"
+   "updated": "2026-12-31T18:48:04.742Z"
   },
   {
    "key": "https://x402.freeq.one/tools/ens_resolve_by_address",
@@ -1335,7 +1713,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:31.441Z"
+   "updated": "2026-12-31T18:48:03.297Z"
   },
   {
    "key": "https://x402.freeq.one/tools/food_product_lookup_by_query",
@@ -1344,7 +1722,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:29.998Z"
+   "updated": "2026-12-31T18:48:01.831Z"
   },
   {
    "key": "https://x402.freeq.one/tools/maven_artifact_info_by_coordinate",
@@ -1353,7 +1731,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:28.553Z"
+   "updated": "2026-12-31T18:48:00.366Z"
   },
   {
    "key": "https://x402.freeq.one/tools/factorio_mod_search_by_mod",
@@ -1362,7 +1740,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:27.114Z"
+   "updated": "2026-12-31T18:47:58.907Z"
   },
   {
    "key": "https://x402.freeq.one/tools/openvsx_extension_info_by_publisher_extension",
@@ -1371,7 +1749,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:25.646Z"
+   "updated": "2026-12-31T18:47:57.477Z"
   },
   {
    "key": "https://x402.freeq.one/tools/github_repo_health_by_url",
@@ -1380,7 +1758,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:24.179Z"
+   "updated": "2026-12-31T18:47:56.035Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sms_number_rent_whatsapp",
@@ -1389,7 +1767,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "190000",
-   "updated": "2026-12-30T20:57:22.735Z"
+   "updated": "2026-12-31T18:47:54.576Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sms_number_rent_telegram",
@@ -1398,7 +1776,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "400000",
-   "updated": "2026-12-30T20:57:21.298Z"
+   "updated": "2026-12-31T18:47:53.139Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sms_number_rent_google",
@@ -1407,7 +1785,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "140000",
-   "updated": "2026-12-30T20:57:19.744Z"
+   "updated": "2026-12-31T18:47:51.685Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sms_number_rent_tiktok",
@@ -1416,7 +1794,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "40000",
-   "updated": "2026-12-30T20:57:18.305Z"
+   "updated": "2026-12-31T18:47:50.231Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sms_number_rent_x",
@@ -1425,7 +1803,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "70000",
-   "updated": "2026-12-30T20:57:16.879Z"
+   "updated": "2026-12-31T18:47:48.769Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sms_number_rent_discord",
@@ -1434,7 +1812,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "60000",
-   "updated": "2026-12-30T20:57:15.382Z"
+   "updated": "2026-12-31T18:47:47.304Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hotp_verify",
@@ -1443,7 +1821,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:13.604Z"
+   "updated": "2026-12-31T18:47:45.859Z"
   },
   {
    "key": "https://x402.freeq.one/tools/smtp_send",
@@ -1452,7 +1830,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:12.054Z"
+   "updated": "2026-12-31T18:47:44.391Z"
   },
   {
    "key": "https://x402.freeq.one/tools/gpu_compare",
@@ -1461,7 +1839,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:10.617Z"
+   "updated": "2026-12-31T18:47:42.828Z"
   },
   {
    "key": "https://x402.freeq.one/tools/country_info",
@@ -1470,7 +1848,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:09.161Z"
+   "updated": "2026-12-31T18:47:41.219Z"
   },
   {
    "key": "https://x402.freeq.one/tools/email_parse",
@@ -1479,7 +1857,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:57:07.741Z"
+   "updated": "2026-12-31T18:47:39.763Z"
   },
   {
    "key": "https://x402.freeq.one/tools/email_auth_audit",
@@ -1488,7 +1866,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:57:06.303Z"
+   "updated": "2026-12-31T18:47:38.258Z"
   },
   {
    "key": "https://x402.freeq.one/tools/email_deliverability_check",
@@ -1497,7 +1875,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:57:04.888Z"
+   "updated": "2026-12-31T18:47:36.822Z"
   },
   {
    "key": "https://x402.freeq.one/tools/deep_research",
@@ -1506,7 +1884,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "64000",
-   "updated": "2026-12-30T20:57:03.436Z"
+   "updated": "2026-12-31T18:47:35.377Z"
   },
   {
    "key": "https://x402.freeq.one/tools/us_census_geographies",
@@ -1515,7 +1893,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:57:01.988Z"
+   "updated": "2026-12-31T18:47:33.886Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hts_tariff_lookup",
@@ -1524,7 +1902,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "8000",
-   "updated": "2026-12-30T20:57:00.528Z"
+   "updated": "2026-12-31T18:47:32.428Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_food_hygiene",
@@ -1533,7 +1911,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:59.085Z"
+   "updated": "2026-12-31T18:47:30.968Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_planning_constraints",
@@ -1542,7 +1920,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:56:57.647Z"
+   "updated": "2026-12-31T18:47:29.517Z"
   },
   {
    "key": "https://x402.freeq.one/tools/drug_price_nadac",
@@ -1551,7 +1929,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:56.197Z"
+   "updated": "2026-12-31T18:47:28.024Z"
   },
   {
    "key": "https://x402.freeq.one/tools/fda_drug_shortages",
@@ -1560,7 +1938,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:54.771Z"
+   "updated": "2026-12-31T18:47:26.404Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_house_prices",
@@ -1569,7 +1947,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:56:53.346Z"
+   "updated": "2026-12-31T18:47:24.894Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_flood_warnings",
@@ -1578,7 +1956,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:51.867Z"
+   "updated": "2026-12-31T18:47:23.373Z"
   },
   {
    "key": "https://x402.freeq.one/tools/ncbi_gene",
@@ -1587,7 +1965,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:50.437Z"
+   "updated": "2026-12-31T18:47:21.443Z"
   },
   {
    "key": "https://x402.freeq.one/tools/exoplanet_lookup",
@@ -1596,7 +1974,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:48.954Z"
+   "updated": "2026-12-31T18:47:19.628Z"
   },
   {
    "key": "https://x402.freeq.one/tools/inaturalist_observations",
@@ -1605,7 +1983,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:47.430Z"
+   "updated": "2026-12-31T18:47:18.036Z"
   },
   {
    "key": "https://x402.freeq.one/tools/gbif_species",
@@ -1614,7 +1992,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:45.989Z"
+   "updated": "2026-12-31T18:47:16.589Z"
   },
   {
    "key": "https://x402.freeq.one/tools/chembl_drug_profile",
@@ -1623,7 +2001,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:44.497Z"
+   "updated": "2026-12-31T18:47:15.110Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uk_crime_trend",
@@ -1632,7 +2010,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:56:42.923Z"
+   "updated": "2026-12-31T18:47:13.563Z"
   },
   {
    "key": "https://x402.freeq.one/tools/federal_register_search",
@@ -1641,7 +2019,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:41.466Z"
+   "updated": "2026-12-31T18:47:12.104Z"
   },
   {
    "key": "https://x402.freeq.one/tools/ecfr_regulation_search",
@@ -1650,7 +2028,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:40.001Z"
+   "updated": "2026-12-31T18:47:10.667Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hospital_quality",
@@ -1659,7 +2037,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:38.582Z"
+   "updated": "2026-12-31T18:47:09.232Z"
   },
   {
    "key": "https://x402.freeq.one/tools/epa_facility_compliance",
@@ -1668,7 +2046,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:37.169Z"
+   "updated": "2026-12-31T18:47:07.767Z"
   },
   {
    "key": "https://x402.freeq.one/tools/cfpb_complaint_profile",
@@ -1677,7 +2055,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:35.743Z"
+   "updated": "2026-12-31T18:47:06.327Z"
   },
   {
    "key": "https://x402.freeq.one/tools/uniprot_protein",
@@ -1686,7 +2064,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:56:34.310Z"
+   "updated": "2026-12-31T18:47:04.876Z"
   },
   {
    "key": "https://x402.freeq.one/tools/clojars_search",
@@ -1695,7 +2073,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:32.875Z"
+   "updated": "2026-12-31T18:47:03.421Z"
   },
   {
    "key": "https://x402.freeq.one/tools/crates_package_info",
@@ -1704,7 +2082,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:31.450Z"
+   "updated": "2026-12-31T18:47:01.943Z"
   },
   {
    "key": "https://x402.freeq.one/tools/tvmaze_show",
@@ -1713,7 +2091,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:30.029Z"
+   "updated": "2026-12-31T18:47:00.477Z"
   },
   {
    "key": "https://x402.freeq.one/tools/treasury_fiscal_snapshot",
@@ -1722,7 +2100,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:28.589Z"
+   "updated": "2026-12-31T18:46:58.985Z"
   },
   {
    "key": "https://x402.freeq.one/tools/streamflow_gauge",
@@ -1731,7 +2109,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:27.135Z"
+   "updated": "2026-12-31T18:46:57.548Z"
   },
   {
    "key": "https://x402.freeq.one/tools/pubchem_compound",
@@ -1740,7 +2118,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:25.676Z"
+   "updated": "2026-12-31T18:46:55.963Z"
   },
   {
    "key": "https://x402.freeq.one/tools/rxnorm_drug_lookup",
@@ -1749,7 +2127,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:24.208Z"
+   "updated": "2026-12-31T18:46:54.479Z"
   },
   {
    "key": "https://x402.freeq.one/tools/ipo_calendar",
@@ -1758,7 +2136,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:22.765Z"
+   "updated": "2026-12-31T18:46:53.021Z"
   },
   {
    "key": "https://x402.freeq.one/tools/dividend_calendar",
@@ -1767,7 +2145,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:56:21.276Z"
+   "updated": "2026-12-31T18:46:51.577Z"
   },
   {
    "key": "https://x402.freeq.one/tools/equity_technicals",
@@ -1776,7 +2154,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:56:19.870Z"
+   "updated": "2026-12-31T18:46:50.075Z"
   },
   {
    "key": "https://x402.freeq.one/tools/stock_quote",
@@ -1785,7 +2163,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:56:18.427Z"
+   "updated": "2026-12-31T18:46:48.630Z"
   },
   {
    "key": "https://x402.freeq.one/tools/earnings_calendar",
@@ -1794,7 +2172,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:16.969Z"
+   "updated": "2026-12-31T18:46:47.177Z"
   },
   {
    "key": "https://x402.freeq.one/tools/book_lookup",
@@ -1803,7 +2181,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:56:15.437Z"
+   "updated": "2026-12-31T18:46:45.736Z"
   },
   {
    "key": "https://x402.freeq.one/tools/fema_disasters",
@@ -1812,7 +2190,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:56:13.990Z"
+   "updated": "2026-12-31T18:46:44.310Z"
   },
   {
    "key": "https://x402.freeq.one/tools/podcast_search",
@@ -1821,7 +2199,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:12.546Z"
+   "updated": "2026-12-31T18:46:42.750Z"
   },
   {
    "key": "https://x402.freeq.one/tools/met_museum_artwork",
@@ -1830,7 +2208,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:11.109Z"
+   "updated": "2026-12-31T18:46:41.212Z"
   },
   {
    "key": "https://x402.freeq.one/tools/scryfall_card_search",
@@ -1839,7 +2217,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:09.668Z"
+   "updated": "2026-12-31T18:46:39.749Z"
   },
   {
    "key": "https://x402.freeq.one/tools/pokeapi_pokemon",
@@ -1848,7 +2226,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:08.237Z"
+   "updated": "2026-12-31T18:46:38.270Z"
   },
   {
    "key": "https://x402.freeq.one/tools/yugioh_card_search",
@@ -1857,7 +2235,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:06.803Z"
+   "updated": "2026-12-31T18:46:36.807Z"
   },
   {
    "key": "https://x402.freeq.one/tools/jokeapi_joke",
@@ -1866,7 +2244,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:05.363Z"
+   "updated": "2026-12-31T18:46:35.314Z"
   },
   {
    "key": "https://x402.freeq.one/tools/deezer_track_search",
@@ -1875,7 +2253,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:03.840Z"
+   "updated": "2026-12-31T18:46:33.864Z"
   },
   {
    "key": "https://x402.freeq.one/tools/music_intel",
@@ -1884,7 +2262,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:56:02.398Z"
+   "updated": "2026-12-31T18:46:32.405Z"
   },
   {
    "key": "https://x402.freeq.one/tools/space_launches",
@@ -1893,7 +2271,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:56:00.913Z"
+   "updated": "2026-12-31T18:46:30.951Z"
   },
   {
    "key": "https://x402.freeq.one/tools/treasury_auctions",
@@ -1902,7 +2280,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:59.481Z"
+   "updated": "2026-12-31T18:46:29.495Z"
   },
   {
    "key": "https://x402.freeq.one/tools/npi_registry_lookup",
@@ -1911,7 +2289,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:55:58.063Z"
+   "updated": "2026-12-31T18:46:28.047Z"
   },
   {
    "key": "https://x402.freeq.one/tools/macro_labor_bundle",
@@ -1920,7 +2298,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "10000",
-   "updated": "2026-12-30T20:55:56.629Z"
+   "updated": "2026-12-31T18:46:26.603Z"
   },
   {
    "key": "https://x402.freeq.one/tools/payment_verify",
@@ -1929,7 +2307,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:55.208Z"
+   "updated": "2026-12-31T18:46:25.160Z"
   },
   {
    "key": "https://x402.freeq.one/tools/tx_simulation",
@@ -1938,7 +2316,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:53.709Z"
+   "updated": "2026-12-31T18:46:23.668Z"
   },
   {
    "key": "https://x402.freeq.one/tools/aviation_weather_status",
@@ -1947,7 +2325,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:55:52.273Z"
+   "updated": "2026-12-31T18:46:22.192Z"
   },
   {
    "key": "https://x402.freeq.one/tools/reddit_search",
@@ -1955,8 +2333,8 @@
    "url": "https://x402.freeq.one/tools/reddit_search",
    "type": "http",
    "network": "eip155:8453",
-   "price": "10000",
-   "updated": "2026-12-30T20:55:50.775Z"
+   "price": "5000",
+   "updated": "2026-12-31T18:46:20.572Z"
   },
   {
    "key": "https://x402.freeq.one/tools/road_route",
@@ -1965,7 +2343,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:55:48.911Z"
+   "updated": "2026-12-31T18:46:19.092Z"
   },
   {
    "key": "https://x402.freeq.one/tools/places_nearby",
@@ -1974,7 +2352,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:55:47.431Z"
+   "updated": "2026-12-31T18:46:17.628Z"
   },
   {
    "key": "https://x402.freeq.one/tools/compound_interest",
@@ -1983,7 +2361,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:45.985Z"
+   "updated": "2026-12-31T18:46:16.172Z"
   },
   {
    "key": "https://x402.freeq.one/tools/mortgage_rates",
@@ -1992,7 +2370,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:44.500Z"
+   "updated": "2026-12-31T18:46:14.723Z"
   },
   {
    "key": "https://x402.freeq.one/tools/macro_rates_snapshot",
@@ -2001,7 +2379,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:55:43.069Z"
+   "updated": "2026-12-31T18:46:13.072Z"
   },
   {
    "key": "https://x402.freeq.one/tools/f1_standings",
@@ -2010,7 +2388,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:41.654Z"
+   "updated": "2026-12-31T18:46:11.601Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sports_standings",
@@ -2019,7 +2397,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:40.189Z"
+   "updated": "2026-12-31T18:46:10.146Z"
   },
   {
    "key": "https://x402.freeq.one/tools/nasa_neo_approaches",
@@ -2028,7 +2406,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:38.762Z"
+   "updated": "2026-12-31T18:46:08.697Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sun_moon_times",
@@ -2037,7 +2415,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:37.340Z"
+   "updated": "2026-12-31T18:46:07.240Z"
   },
   {
    "key": "https://x402.freeq.one/tools/weather_alerts",
@@ -2046,7 +2424,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:55:35.915Z"
+   "updated": "2026-12-31T18:46:05.783Z"
   },
   {
    "key": "https://x402.freeq.one/tools/cftc_cot_positioning",
@@ -2055,7 +2433,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:55:34.456Z"
+   "updated": "2026-12-31T18:46:04.084Z"
   },
   {
    "key": "https://x402.freeq.one/tools/defi_options",
@@ -2064,7 +2442,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:33.027Z"
+   "updated": "2026-12-31T18:46:02.604Z"
   },
   {
    "key": "https://x402.freeq.one/tools/carry_live_performance",
@@ -2073,7 +2451,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:31.619Z"
+   "updated": "2026-12-31T18:46:01.132Z"
   },
   {
    "key": "https://x402.freeq.one/tools/carry_plan",
@@ -2082,7 +2460,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "7000",
-   "updated": "2026-12-30T20:55:30.172Z"
+   "updated": "2026-12-31T18:45:41.245Z"
   },
   {
    "key": "https://x402.freeq.one/tools/carry_opportunities",
@@ -2091,7 +2469,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:28.743Z"
+   "updated": "2026-12-31T18:45:39.805Z"
   },
   {
    "key": "https://x402.freeq.one/tools/perps_funding",
@@ -2100,7 +2478,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:27.275Z"
+   "updated": "2026-12-31T18:45:38.369Z"
   },
   {
    "key": "https://x402.freeq.one/tools/options_iv_snapshot",
@@ -2109,7 +2487,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:25.839Z"
+   "updated": "2026-12-31T18:45:36.889Z"
   },
   {
    "key": "https://x402.freeq.one/tools/eurostat_indicator",
@@ -2118,7 +2496,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:24.387Z"
+   "updated": "2026-12-31T18:45:35.428Z"
   },
   {
    "key": "https://x402.freeq.one/tools/world_bank_indicator",
@@ -2127,7 +2505,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:22.902Z"
+   "updated": "2026-12-31T18:45:33.982Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sec_13dg_beneficial_ownership",
@@ -2136,7 +2514,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:21.383Z"
+   "updated": "2026-12-31T18:45:32.536Z"
   },
   {
    "key": "https://x402.freeq.one/tools/flights_overhead",
@@ -2145,7 +2523,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:19.953Z"
+   "updated": "2026-12-31T18:45:31.053Z"
   },
   {
    "key": "https://x402.freeq.one/tools/visa_requirement_check",
@@ -2154,7 +2532,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "3000",
-   "updated": "2026-12-30T20:55:18.522Z"
+   "updated": "2026-12-31T18:45:29.616Z"
   },
   {
    "key": "https://x402.freeq.one/tools/border_wait_times",
@@ -2163,7 +2541,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:55:17.101Z"
+   "updated": "2026-12-31T18:45:28.131Z"
   },
   {
    "key": "https://x402.freeq.one/tools/airport_lookup",
@@ -2172,7 +2550,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:15.626Z"
+   "updated": "2026-12-31T18:45:26.664Z"
   },
   {
    "key": "https://x402.freeq.one/tools/flight_status",
@@ -2181,7 +2559,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "5000",
-   "updated": "2026-12-30T20:55:14.203Z"
+   "updated": "2026-12-31T18:45:25.215Z"
   },
   {
    "key": "https://x402.freeq.one/tools/word_ladder",
@@ -2190,7 +2568,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:12.738Z"
+   "updated": "2026-12-31T18:45:23.741Z"
   },
   {
    "key": "https://x402.freeq.one/tools/math_challenge",
@@ -2199,7 +2577,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:11.009Z"
+   "updated": "2026-12-31T18:45:22.306Z"
   },
   {
    "key": "https://x402.freeq.one/tools/anagram_challenge",
@@ -2208,7 +2586,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:09.581Z"
+   "updated": "2026-12-31T18:45:20.815Z"
   },
   {
    "key": "https://x402.freeq.one/tools/hangman_daily",
@@ -2217,7 +2595,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:08.068Z"
+   "updated": "2026-12-31T18:45:19.397Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sudoku_puzzle",
@@ -2226,7 +2604,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:06.558Z"
+   "updated": "2026-12-31T18:45:17.947Z"
   },
   {
    "key": "https://x402.freeq.one/tools/wordle_daily",
@@ -2235,7 +2613,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:05.123Z"
+   "updated": "2026-12-31T18:45:16.515Z"
   },
   {
    "key": "https://x402.freeq.one/tools/trivia_quiz",
@@ -2244,7 +2622,16 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:03.701Z"
+   "updated": "2026-12-31T18:45:15.040Z"
+  },
+  {
+   "key": "https://merchant.payai.network/api/v1/keys/vend",
+   "name": "merchant.payai.network",
+   "url": "https://merchant.payai.network/api/v1/keys/vend",
+   "type": "http",
+   "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+   "price": "1000000",
+   "updated": "2026-12-31T18:45:13.718Z"
   },
   {
    "key": "https://x402.freeq.one/tools/chess_puzzle",
@@ -2253,7 +2640,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:02.269Z"
+   "updated": "2026-12-31T18:45:13.600Z"
   },
   {
    "key": "https://x402.freeq.one/tools/connect_four",
@@ -2262,7 +2649,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:55:00.844Z"
+   "updated": "2026-12-31T18:45:12.151Z"
   },
   {
    "key": "https://x402.freeq.one/tools/tic_tac_toe",
@@ -2271,7 +2658,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:59.064Z"
+   "updated": "2026-12-31T18:45:10.680Z"
   },
   {
    "key": "https://x402.freeq.one/tools/lichess_player_profile",
@@ -2280,7 +2667,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:57.634Z"
+   "updated": "2026-12-31T18:45:09.225Z"
   },
   {
    "key": "https://x402.freeq.one/tools/sports_scores",
@@ -2289,7 +2676,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "4000",
-   "updated": "2026-12-30T20:54:56.176Z"
+   "updated": "2026-12-31T18:45:07.732Z"
   },
   {
    "key": "https://x402.freeq.one/tools/yaml_to_json",
@@ -2298,7 +2685,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:54.720Z"
+   "updated": "2026-12-31T18:45:06.276Z"
   },
   {
    "key": "https://x402.freeq.one/tools/xml_to_json",
@@ -2307,7 +2694,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:53.295Z"
+   "updated": "2026-12-31T18:45:04.785Z"
   },
   {
    "key": "https://x402.freeq.one/tools/json_diff",
@@ -2316,7 +2703,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:51.655Z"
+   "updated": "2026-12-31T18:45:03.117Z"
   },
   {
    "key": "https://x402.freeq.one/tools/cron_next",
@@ -2325,7 +2712,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:50.153Z"
+   "updated": "2026-12-31T18:45:01.665Z"
   },
   {
    "key": "https://x402.freeq.one/tools/readability_score",
@@ -2334,394 +2721,7 @@
    "type": "http",
    "network": "eip155:8453",
    "price": "2000",
-   "updated": "2026-12-30T20:54:48.723Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/markdown_to_html",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/markdown_to_html",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:47.282Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/text_diff",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/text_diff",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:45.844Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/date_diff",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/date_diff",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:44.385Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/timestamp_convert",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/timestamp_convert",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:42.903Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/parse_datetime",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/parse_datetime",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "1000",
-   "updated": "2026-12-30T20:54:41.467Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/totp_verify",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/totp_verify",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:40.010Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/prompt_injection_scan",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/prompt_injection_scan",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T20:54:38.554Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/language_detect",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/language_detect",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:37.136Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/inference_throughput_estimate",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/inference_throughput_estimate",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T20:54:35.642Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/password_generate",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/password_generate",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:33.991Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/license_detect",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/license_detect",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:32.340Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/secret_scan",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/secret_scan",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T20:54:30.923Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/entity_extract",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/entity_extract",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:29.466Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/pii_redact",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/pii_redact",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:28.017Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/iban_validate",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/iban_validate",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:26.586Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/credit_card_validate",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/credit_card_validate",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:25.151Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/bin_lookup",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/bin_lookup",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:23.710Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/break_even_calculator",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/break_even_calculator",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:22.247Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/loan_amortization",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/loan_amortization",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:20.790Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/gleif_lei_lookup",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/gleif_lei_lookup",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:19.335Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/federal_awards_profile",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/federal_awards_profile",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "4000",
-   "updated": "2026-12-30T20:54:17.903Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/vehicle_safety",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/vehicle_safety",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "4000",
-   "updated": "2026-12-30T20:54:16.447Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/rpc_avalanche",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/rpc_avalanche",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:14.618Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/dao_governance_proposals",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/dao_governance_proposals",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T20:54:13.063Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_protocol",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_protocol",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:11.646Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/rpc_bsc",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/rpc_bsc",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:10.219Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/dex_volume",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/dex_volume",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:08.788Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/rpc_polygon",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/rpc_polygon",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:07.369Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/ledger_report_job",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/ledger_report_job",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "250000",
-   "updated": "2026-12-30T20:54:05.921Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/ledger_summary",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/ledger_summary",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "8000",
-   "updated": "2026-12-30T20:54:04.443Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_tvl_live",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_tvl_live",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:03.025Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_tvl_history",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_tvl_history",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:01.580Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/nft_floor_price",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/nft_floor_price",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:54:00.083Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/rpc_linea",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/rpc_linea",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:58.624Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/dex_swap_quote",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/dex_swap_quote",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:57.177Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/dex_new_trending_pools",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/dex_new_trending_pools",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T20:53:55.631Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_hacks",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_hacks",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:54.170Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_fees",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_fees",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:52.713Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_yields",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_yields",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:51.247Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/defi_yield_search",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/defi_yield_search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "3000",
-   "updated": "2026-12-30T20:53:49.818Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/doaj_search",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/doaj_search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:48.384Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/europepmc_search",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/europepmc_search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:46.937Z"
-  },
-  {
-   "key": "https://x402.freeq.one/tools/pubmed_search",
-   "name": "x402.freeq.one",
-   "url": "https://x402.freeq.one/tools/pubmed_search",
-   "type": "http",
-   "network": "eip155:8453",
-   "price": "2000",
-   "updated": "2026-12-30T20:53:45.517Z"
+   "updated": "2026-12-31T18:45:00.003Z"
   }
  ]
 }
